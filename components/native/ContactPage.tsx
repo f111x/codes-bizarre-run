@@ -20,7 +20,7 @@ export default function ContactPage({ content, config }: NativePageProps) {
 
   return (
     <>
-      <SiteHeader />
+      <SiteHeader config={config} />
       <main id="main">
         <PageHead content={content} />
 
@@ -43,7 +43,7 @@ export default function ContactPage({ content, config }: NativePageProps) {
 
         <FaqList faq={content.faq} title={strings.faqTitle} />
       </main>
-      <SiteFooter />
+      <SiteFooter config={config} />
     </>
   );
 }

@@ -39,7 +39,7 @@ export default function HomePage({ content, config }: NativePageProps) {
 
   return (
     <>
-      <SiteHeader />
+      <SiteHeader config={config} />
       <main id="main">
         <header className="page-head cbr-home-head">
           <h1>{content.h1}</h1>
@@ -80,7 +80,7 @@ export default function HomePage({ content, config }: NativePageProps) {
           );
         })}
       </main>
-      <SiteFooter />
+      <SiteFooter config={config} />
     </>
   );
 }
