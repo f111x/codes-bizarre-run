@@ -112,7 +112,7 @@
     {
       "id": "sources",
       "title": "Where these codes come from",
-      "body": "Nothing here is tested in the game automatically. Codes are read from public pages by hand and dated, so you can see how fresh each source is. Every row below was last verified on 9 December 2026.",
+      "body": "Nothing here is tested in the game automatically. Codes are read from public pages by hand and dated, so you can see how fresh each source is.",
       "table": {
         "caption": "Code sources checked for this page",
         "columns": [
@@ -186,8 +186,7 @@
             "observedAt": "2026-12-09",
             "sourceUrl": "https://www.pcgamesn.com/a-bizarre-run/"
           }
-        ],
-        "lastCheckedAt": "2026-12-09"
+        ]
       }
     }
   ],
