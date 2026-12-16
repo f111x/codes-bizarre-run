@@ -1,0 +1,81 @@
+{
+  "title": "Contact Codes Bizarre Run: Report a Code or Ask Anything",
+  "description": "Write to the person who runs Codes Bizarre Run. Report a code that did not work, send a code we are missing, or ask for your details to be deleted.",
+  "h1": "Contact Codes Bizarre Run",
+  "heroText": "Send the message through the form on this page. It reaches the person who runs the site, and there is no account to create and no shared inbox to guess at. If you only need the redemption steps, the [step-by-step guide](/redeem-codes/) has them.",
+  "ctas": [
+    {
+      "label": "Send a message",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "contact-method",
+      "title": "How to reach us",
+      "body": "One form, one inbox, one owner. Tell us what you tried and we can check it against the source pages instead of guessing.",
+      "items": [
+        {
+          "title": "Use the form on this page",
+          "body": "The message goes to the site's owner directly. Nothing is shared with a third-party ticketing service and no login is required."
+        },
+        {
+          "title": "What to include",
+          "body": "The code exactly as you entered it, the date, what the game said on screen, and what you expected instead. A screenshot of the message helps when you have one."
+        },
+        {
+          "title": "What we can help with",
+          "body": "Codes that do not work, codes we are missing, a page that has gone out of date, and privacy or deletion requests."
+        },
+        {
+          "title": "What we cannot help with",
+          "body": "Anything inside your Roblox account. We cannot restore items, lift a ban or change how the game works; those go to Roblox support and the game's developers."
+        },
+        {
+          "title": "How replies work",
+          "body": "Replies go out in the order messages arrive. A code report usually needs a check against the source pages first, so it takes a little longer than a simple question."
+        }
+      ]
+    },
+    {
+      "id": "report-a-wrong-code",
+      "title": "Reporting a code that did not work",
+      "body": "One message per code is enough if it carries the detail below. A report we cannot reproduce usually needs a second round trip, so fill it in once.",
+      "steps": [
+        {
+          "title": "Copy the code exactly",
+          "body": "Paste the code as you typed it, capitals included, so we test the same string you did rather than a cleaned-up version of it."
+        },
+        {
+          "title": "Note the exact message",
+          "body": "Copy the wording on screen. Invalid code, wrong reward and nothing happening are three different failures with three different causes."
+        },
+        {
+          "title": "Say what you expected",
+          "body": "The reward listed next to the code, so we can tell a mistyped code apart from a reward that has been changed by an update."
+        },
+        {
+          "title": "Add the date and the code history",
+          "body": "The day you tried it, and whether the same code worked for you before. Codes expire fast, and an expired code refuses without a message."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact Codes Bizarre Run",
+    "description": "How to reach the owner of Codes Bizarre Run, and what to include when reporting a code that did not work.",
+    "author": {
+      "@type": "Organization",
+      "name": "Codes Bizarre Run"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Codes Bizarre Run"
+    },
+    "url": "https://site.example/contact/",
+    "inLanguage": "en"
+  }
+}

@@ -1,0 +1,623 @@
+{
+  "title": "Codes Bizarre Run: Working Codes and Rewards (Dec 2026)",
+  "description": "Every A Bizarre Run code with its reward, a dated status and the day it was last verified, plus where to paste it in the game. Codes Bizarre Run updates as new ones drop.",
+  "h1": "Codes Bizarre Run: Working Codes and Rewards",
+  "heroText": "Codes Bizarre Run lists every A Bizarre Run code published for the 2026 season, with the reward it pays, a status for each one and the day we last verified it — so you can copy a code, paste it into the shop and get back to the race. The [step-by-step guide](/redeem-codes/) shows exactly where the Codes button sits.",
+  "ctas": [
+    {
+      "label": "Copy a code from the table",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Report a code that failed",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "live-codes-table",
+      "title": "A Bizarre Run codes and what they pay",
+      "body": "Every code our sources published for the 2026 season, with the reward it pays, its status and the day we last checked it against the source. Where two pages disagree about the same code, both readings stay in the table.",
+      "table": {
+        "caption": "A Bizarre Run codes read on 9 December 2026",
+        "columns": [
+          "Code",
+          "Reward",
+          "Released",
+          "Status",
+          "Last verified",
+          "Source"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "MIDWEEKUPDATE",
+              "3 Rokakaka Fruit, 2 Stand Arrows and $2,000",
+              "2 Dec 2026",
+              "unconfirmed",
+              "9 Dec 2026",
+              "A Bizarre Run Wiki — listed as active"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "code-midweekupdate-2026-12-02",
+            "evidenceRefs": [
+              "ev_054",
+              "ev_077"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://a-bizarre-run.fandom.com/wiki/Codes"
+          },
+          {
+            "cells": [
+              "UPDATE3",
+              "3 Rokakaka Fruit, 2 Stand Arrows, 1 Shiny Stand Arrow and $4,000",
+              "27 Nov 2026",
+              "expired",
+              "9 Dec 2026",
+              "A Bizarre Run Wiki — marked expired"
+            ],
+            "status": "expired",
+            "recordKey": "code-update3-wiki-2026-11-27",
+            "evidenceRefs": [
+              "ev_054",
+              "ev_077"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://a-bizarre-run.fandom.com/wiki/Codes"
+          },
+          {
+            "cells": [
+              "UPDATE3",
+              "One shiny arrow, two normal arrows, three rokakaka fruits and 4k cash",
+              "Listed as new on 1 Dec 2026",
+              "unconfirmed",
+              "9 Dec 2026",
+              "PCGamesN — page updated 1 Dec 2026"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "code-update3-pcgamesn-2026-12-01",
+            "evidenceRefs": [
+              "ev_044",
+              "ev_048"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://www.pcgamesn.com/a-bizarre-run/"
+          },
+          {
+            "cells": [
+              "RELEASE",
+              "$15,000",
+              "4 Nov 2026",
+              "expired",
+              "9 Dec 2026",
+              "A Bizarre Run Wiki"
+            ],
+            "status": "expired",
+            "recordKey": "code-release-2026-11-04",
+            "evidenceRefs": [
+              "ev_054",
+              "ev_077"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://a-bizarre-run.fandom.com/wiki/Codes"
+          },
+          {
+            "cells": [
+              "50KLIKES",
+              "$5,000, 1 Rokakaka Fruit, 1 Stand Arrow",
+              "7 Nov 2026",
+              "expired",
+              "9 Dec 2026",
+              "A Bizarre Run Wiki"
+            ],
+            "status": "expired",
+            "recordKey": "code-50klikes-2026-11-07",
+            "evidenceRefs": [
+              "ev_054",
+              "ev_077"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://a-bizarre-run.fandom.com/wiki/Codes"
+          },
+          {
+            "cells": [
+              "D4C",
+              "$8,000, 1 Rokakaka Fruit, 1 Stand Arrow",
+              "7 Nov 2026",
+              "expired",
+              "9 Dec 2026",
+              "A Bizarre Run Wiki"
+            ],
+            "status": "expired",
+            "recordKey": "code-d4c-2026-11-07",
+            "evidenceRefs": [
+              "ev_054",
+              "ev_077"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://a-bizarre-run.fandom.com/wiki/Codes"
+          },
+          {
+            "cells": [
+              "FIXEDANTITEAM",
+              "1 Rokakaka Fruit, 1 Stand Arrow",
+              "8 Nov 2026",
+              "expired",
+              "9 Dec 2026",
+              "A Bizarre Run Wiki"
+            ],
+            "status": "expired",
+            "recordKey": "code-fixedantiteam-2026-11-08",
+            "evidenceRefs": [
+              "ev_054",
+              "ev_077"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://a-bizarre-run.fandom.com/wiki/Codes"
+          },
+          {
+            "cells": [
+              "100KLIKES",
+              "1 Spin Ticket, 2 Rokakaka Fruit, 2 Stand Arrows",
+              "8 Nov 2026",
+              "expired",
+              "9 Dec 2026",
+              "A Bizarre Run Wiki"
+            ],
+            "status": "expired",
+            "recordKey": "code-100klikes-2026-11-08",
+            "evidenceRefs": [
+              "ev_054",
+              "ev_077"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://a-bizarre-run.fandom.com/wiki/Codes"
+          },
+          {
+            "cells": [
+              "150KLIKES",
+              "1 Spin Ticket, 2 Rokakaka Fruit, 2 Stand Arrows",
+              "9 Nov 2026",
+              "expired",
+              "9 Dec 2026",
+              "A Bizarre Run Wiki"
+            ],
+            "status": "expired",
+            "recordKey": "code-150klikes-2026-11-09",
+            "evidenceRefs": [
+              "ev_054",
+              "ev_077"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://a-bizarre-run.fandom.com/wiki/Codes"
+          },
+          {
+            "cells": [
+              "SUPPLYPACKAGE",
+              "1 Spin Ticket, 1 Stand Arrow",
+              "11 Nov 2026",
+              "expired",
+              "9 Dec 2026",
+              "A Bizarre Run Wiki"
+            ],
+            "status": "expired",
+            "recordKey": "code-supplypackage-2026-11-11",
+            "evidenceRefs": [
+              "ev_054",
+              "ev_077"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://a-bizarre-run.fandom.com/wiki/Codes"
+          },
+          {
+            "cells": [
+              "200KLIKES",
+              "1 Spin Ticket, 1 Rokakaka Fruit, 1 Stand Arrow",
+              "11 Nov 2026",
+              "expired",
+              "9 Dec 2026",
+              "A Bizarre Run Wiki"
+            ],
+            "status": "expired",
+            "recordKey": "code-200klikes-2026-11-11",
+            "evidenceRefs": [
+              "ev_054",
+              "ev_077"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://a-bizarre-run.fandom.com/wiki/Codes"
+          },
+          {
+            "cells": [
+              "SCARYMONSTERS",
+              "2 Rokakaka Fruit, 2 Stand Arrows",
+              "13 Nov 2026",
+              "expired",
+              "9 Dec 2026",
+              "A Bizarre Run Wiki"
+            ],
+            "status": "expired",
+            "recordKey": "code-scarymonsters-2026-11-13",
+            "evidenceRefs": [
+              "ev_054",
+              "ev_077"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://a-bizarre-run.fandom.com/wiki/Codes"
+          },
+          {
+            "cells": [
+              "SHUTDOWNSORRY",
+              "1 Rokakaka Fruit, 1 Stand Arrow",
+              "13 Nov 2026",
+              "expired",
+              "9 Dec 2026",
+              "A Bizarre Run Wiki"
+            ],
+            "status": "expired",
+            "recordKey": "code-shutdownsorry-2026-11-13",
+            "evidenceRefs": [
+              "ev_054",
+              "ev_077"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://a-bizarre-run.fandom.com/wiki/Codes"
+          },
+          {
+            "cells": [
+              "CONSOLEFIX",
+              "1 Shiny Stand Arrow",
+              "13 Nov 2026",
+              "expired",
+              "9 Dec 2026",
+              "A Bizarre Run Wiki"
+            ],
+            "status": "expired",
+            "recordKey": "code-consolefix-2026-11-13",
+            "evidenceRefs": [
+              "ev_054",
+              "ev_077"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://a-bizarre-run.fandom.com/wiki/Codes"
+          },
+          {
+            "cells": [
+              "WIRED",
+              "2 Rokakaka Fruit, 2 Stand Arrows",
+              "13 Nov 2026",
+              "expired",
+              "9 Dec 2026",
+              "A Bizarre Run Wiki"
+            ],
+            "status": "expired",
+            "recordKey": "code-wired-2026-11-13",
+            "evidenceRefs": [
+              "ev_054",
+              "ev_077"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://a-bizarre-run.fandom.com/wiki/Codes"
+          },
+          {
+            "cells": [
+              "250KLIKES",
+              "2 Rokakaka Fruit, 2 Stand Arrows",
+              "15 Nov 2026",
+              "expired",
+              "9 Dec 2026",
+              "A Bizarre Run Wiki"
+            ],
+            "status": "expired",
+            "recordKey": "code-250klikes-2026-11-15",
+            "evidenceRefs": [
+              "ev_054",
+              "ev_077"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://a-bizarre-run.fandom.com/wiki/Codes"
+          },
+          {
+            "cells": [
+              "300KLIKES",
+              "1 Shiny Stand Arrow and $7,000",
+              "15 Nov 2026",
+              "expired",
+              "9 Dec 2026",
+              "A Bizarre Run Wiki"
+            ],
+            "status": "expired",
+            "recordKey": "code-300klikes-2026-11-15",
+            "evidenceRefs": [
+              "ev_054",
+              "ev_077"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://a-bizarre-run.fandom.com/wiki/Codes"
+          },
+          {
+            "cells": [
+              "350KLIKES",
+              "2 Rokakaka Fruit and 1 Stand Arrow",
+              "20 Nov 2026",
+              "expired",
+              "9 Dec 2026",
+              "A Bizarre Run Wiki"
+            ],
+            "status": "expired",
+            "recordKey": "code-350klikes-2026-11-20",
+            "evidenceRefs": [
+              "ev_054",
+              "ev_077"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://a-bizarre-run.fandom.com/wiki/Codes"
+          },
+          {
+            "cells": [
+              "QOLUPD",
+              "1 Rokakaka Fruit and 1 Shiny Stand Arrow",
+              "20 Nov 2026",
+              "expired",
+              "9 Dec 2026",
+              "A Bizarre Run Wiki"
+            ],
+            "status": "expired",
+            "recordKey": "code-qolupd-2026-11-20",
+            "evidenceRefs": [
+              "ev_054",
+              "ev_077"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://a-bizarre-run.fandom.com/wiki/Codes"
+          },
+          {
+            "cells": [
+              "10MINDELAY",
+              "$2,000",
+              "20 Nov 2026",
+              "expired",
+              "9 Dec 2026",
+              "A Bizarre Run Wiki"
+            ],
+            "status": "expired",
+            "recordKey": "code-10mindelay-2026-11-20",
+            "evidenceRefs": [
+              "ev_054",
+              "ev_077"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://a-bizarre-run.fandom.com/wiki/Codes"
+          },
+          {
+            "cells": [
+              "STAGE3FIX",
+              "1 Rokakaka Fruit and 1 Stand Arrow",
+              "20 Nov 2026",
+              "expired",
+              "9 Dec 2026",
+              "A Bizarre Run Wiki"
+            ],
+            "status": "expired",
+            "recordKey": "code-stage3fix-2026-11-20",
+            "evidenceRefs": [
+              "ev_054",
+              "ev_077"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://a-bizarre-run.fandom.com/wiki/Codes"
+          },
+          {
+            "cells": [
+              "100KINTERESTED",
+              "2 Rokakaka Fruit and 2 Stand Arrows",
+              "26 Nov 2026",
+              "expired",
+              "9 Dec 2026",
+              "A Bizarre Run Wiki"
+            ],
+            "status": "expired",
+            "recordKey": "code-100kinterested-2026-11-26",
+            "evidenceRefs": [
+              "ev_054",
+              "ev_077"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://a-bizarre-run.fandom.com/wiki/Codes"
+          }
+        ],
+        "lastCheckedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "status-legend",
+      "title": "How to read the status column",
+      "body": "Every row carries one of three statuses, and the date in the last column is when we last read the source for that row.",
+      "items": [
+        {
+          "title": "Working",
+          "body": "We pasted the code into the game ourselves and it redeemed. No row is marked working yet, because nobody on our side has redeemed one in game."
+        },
+        {
+          "title": "Unconfirmed",
+          "body": "A source lists the code as usable but we have not tested it ourselves, so it is worth a try rather than a guarantee."
+        },
+        {
+          "title": "Expired",
+          "body": "The source that published the code lists it as expired, which means it will not redeem any more."
+        },
+        {
+          "title": "Last verified",
+          "body": "The date we last read that source. It tells you how fresh the row is, not that a redemption was tested that day."
+        },
+        {
+          "title": "Conflicting sources",
+          "body": "When two pages list the same code differently, we keep both rows instead of quietly choosing one."
+        }
+      ]
+    },
+    {
+      "id": "redeem-summary",
+      "title": "Redeem codes in the shop panel",
+      "body": "Every code goes into the shop panel, and the Codes button sits at the very bottom of it. The [full walkthrough](/redeem-codes/) shows the same path with a screenshot of the panel.",
+      "steps": [
+        {
+          "title": "Open the game",
+          "body": "Start A Bizarre Run in Roblox and finish the short tutorial."
+        },
+        {
+          "title": "Reach stage two",
+          "body": "Race three times; the codes box unlocks once you are past stage two."
+        },
+        {
+          "title": "Open the shop",
+          "body": "Open the shop panel and scroll all the way to the bottom of it."
+        },
+        {
+          "title": "Press Codes",
+          "body": "The Codes button sits at the end of the list, so it is easy to miss while you are mid-race."
+        },
+        {
+          "title": "Paste and redeem",
+          "body": "Paste the code into the box, tap Redeem, and the game shows what you have unlocked."
+        }
+      ],
+      "image": {
+        "src": "/images/run-shop.jpeg",
+        "alt": "A Bizarre Run shop panel with the Codes button at the bottom of the list",
+        "credit": "A Bizarre Run Wiki (Fandom community wiki)",
+        "sourceUrl": "https://a-bizarre-run.fandom.com/wiki/File:Run_Shop.jpeg"
+      }
+    },
+    {
+      "id": "troubleshooting-summary",
+      "title": "Why a code did not work",
+      "body": "Most rejected codes are a typo or a dead code, not a wrong step in the process.",
+      "items": [
+        {
+          "title": "Extra space or wrong case",
+          "body": "A stray space or a lowercase letter is the usual reason a paste is rejected. Copy the code straight out of the table instead of typing it by hand."
+        },
+        {
+          "title": "Already expired",
+          "body": "Most codes in this table lasted days rather than weeks. If the release date on a row is old, treat that code as dead before you paste it."
+        },
+        {
+          "title": "No codes button",
+          "body": "A brand new account has no codes box at all. The game only shows it once the account has raced three times and reached stage two."
+        },
+        {
+          "title": "Where the next code comes from",
+          "body": "The game's own Roblox page asks for 500K LIKES FOR A NEW CODE, and the developer group A Bizarre Run By Current. had 607,051 members when we checked it on 9 December 2026. The Discord link on the game's page is broken right now, so the group and the wiki are where new codes surface first."
+        }
+      ]
+    },
+    {
+      "id": "who-runs-this-site",
+      "title": "Who runs Codes Bizarre Run",
+      "body": "This is an independent, unofficial fan reference for A Bizarre Run, run by its owner. It is not made by, sponsored by, or endorsed by the game's creator or by Roblox.",
+      "items": [
+        {
+          "title": "How it stays honest",
+          "body": "Each row names the page it came from and the date it was read, so you can check the same source yourself. The site also keeps a [privacy policy](/privacy/), [terms of use](/terms/), [cookie notice](/cookies/) and [accessibility statement](/accessibility/)."
+        }
+      ]
+    },
+    {
+      "id": "back-to-the-codes",
+      "title": "Copy one and race",
+      "body": "Take a row from the table above and paste it into the shop."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Which A Bizarre Run code is usable right now?",
+      "answer": "MIDWEEKUPDATE is the only code the fan wiki still lists as active, and PCGamesN still lists UPDATE3 as new. Neither has been redeemed in game yet, so both rows carry the Unconfirmed status rather than Working. Try one, then tell us the result on the [contact page](/contact/) and we will correct that row's status."
+    },
+    {
+      "question": "Do I have to join the Roblox group to redeem a code?",
+      "answer": "No. The game asks you to join its Roblox group before you can redeem, but joining is not actually required: the code goes into the same box either way."
+    },
+    {
+      "question": "How long do A Bizarre Run codes last?",
+      "answer": "Anywhere from a single day to a few weeks. The fan wiki's pre-release table even lists test codes that died on the day they dropped, and there is no fixed expiry window, which is why we keep expired rows visible with their release dates instead of deleting them."
+    },
+    {
+      "question": "A code from the table did not work. What do I do?",
+      "answer": "Send it to us on the [contact page](/contact/) with the code, the reward it showed and the date you tried it. We re-read the source the same day and correct that row's status; a screenshot of the error speeds that up."
+    },
+    {
+      "question": "Where do the reward amounts come from?",
+      "answer": "Straight from the source pages, not from memory: the fan wiki lists a reward for each code, and PCGamesN lists one for the code it still carries. Codes Bizarre Run copies those amounts as published, and keeps both rows when the two pages describe the same code differently."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Codes Bizarre Run",
+        "url": "https://site.example/",
+        "applicationCategory": "GameUtility",
+        "operatingSystem": "Web",
+        "description": "Every A Bizarre Run code with its reward, a dated status and the day it was last verified, plus where to paste it in the game. Codes Bizarre Run updates as new ones drop.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Codes Bizarre Run"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Which A Bizarre Run code is usable right now?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MIDWEEKUPDATE is the only code the fan wiki still lists as active, and PCGamesN still lists UPDATE3 as new. Neither has been redeemed in game yet, so both rows carry the Unconfirmed status rather than Working. Try one, then tell us the result on the contact page and we will correct that row's status."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I have to join the Roblox group to redeem a code?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The game asks you to join its Roblox group before you can redeem, but joining is not actually required: the code goes into the same box either way."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long do A Bizarre Run codes last?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Anywhere from a single day to a few weeks. The fan wiki's pre-release table even lists test codes that died on the day they dropped, and there is no fixed expiry window, which is why we keep expired rows visible with their release dates instead of deleting them."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "A code from the table did not work. What do I do?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Send it to us on the contact page with the code, the reward it showed and the date you tried it. We re-read the source the same day and correct that row's status; a screenshot of the error speeds that up."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where do the reward amounts come from?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Straight from the source pages, not from memory: the fan wiki lists a reward for each code, and PCGamesN lists one for the code it still carries. Codes Bizarre Run copies those amounts as published, and keeps both rows when the two pages describe the same code differently."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

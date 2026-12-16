@@ -1,0 +1,106 @@
+{
+  "title": "Cookie Policy — Codes Bizarre Run",
+  "description": "Codes Bizarre Run sets no tracking cookies. What the site stores, what it does not, and how to clear cookies in your browser.",
+  "h1": "Cookie policy for Codes Bizarre Run",
+  "heroText": "Codes Bizarre Run does not use cookies to follow you around. There is no advertising cookie, no analytics tracker and no banner to dismiss: reading a code list costs you no tracking, and the message form on the contact page works the same way.",
+  "ctas": [
+    {
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
+      "primary": true
+    },
+    {
+      "label": "Ask about cookies",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-this-site-uses",
+      "title": "What this site uses",
+      "body": "Codes Bizarre Run does not set cookies to track you. There is no advertising cookie, no analytics tracker and no banner to dismiss before you can read a code list.",
+      "items": [
+        {
+          "title": "Reading codes and guides",
+          "body": "Nothing is written into your browser while you read. The code tables, the reward lists and the status labels look the same on a first visit and on a return visit."
+        },
+        {
+          "title": "Sending a message",
+          "body": "The contact form posts your message to the site's own backend, which keeps it for the owner. The form stores nothing about you in your browser and still submits with cookies blocked."
+        },
+        {
+          "title": "Links to other sites",
+          "body": "Some pages link out, such as the [A Bizarre Run codes guide on PCGamesN](https://www.pcgamesn.com/a-bizarre-run/) and the [Codes page on the A Bizarre Run wiki](https://a-bizarre-run.fandom.com/wiki/Codes). Those sites run their own cookies, and we neither set nor read them."
+        }
+      ]
+    },
+    {
+      "id": "what-a-cookie-is",
+      "title": "What a cookie actually is",
+      "body": "A cookie is a small file a site asks your browser to store so it can recognise you on the next page. Some cookies keep a site working; the rest exist to follow you around.",
+      "items": [
+        {
+          "title": "Essential cookies",
+          "body": "These keep a site working, for example by remembering a message you dismissed. This site has no message that needs one."
+        },
+        {
+          "title": "Analytics cookies",
+          "body": "These count visits so the owner can see how many people read the site. This site runs none of them."
+        },
+        {
+          "title": "Advertising cookies",
+          "body": "These follow you onto other sites so an ad can follow you too. This site runs none and shows no ads."
+        }
+      ]
+    },
+    {
+      "id": "clearing-cookies",
+      "title": "Clearing cookies in your browser",
+      "body": "Clearing cookies changes nothing here, because there is nothing stored to lose. If you would rather keep none at all, this is where the setting sits.",
+      "items": [
+        {
+          "title": "Chrome and Edge",
+          "body": "Open Settings, go to Privacy and security, choose Third-party cookies, then See all site data and permissions, and delete this site's entry."
+        },
+        {
+          "title": "Safari",
+          "body": "Open Settings, then Privacy, then Manage Website Data, and remove this site's entry from the list."
+        },
+        {
+          "title": "Firefox",
+          "body": "Open Settings, then Privacy & Security, then Cookies and Site Data, then Clear data."
+        },
+        {
+          "title": "iPhone and Android",
+          "body": "In the browser's own site settings, clear this site's data. On iOS the path is Settings, then Safari, then Advanced, then Website Data."
+        }
+      ]
+    },
+    {
+      "id": "policy-updates",
+      "title": "Changes to this policy",
+      "body": "This policy was last reviewed on 9 December 2026. If the site ever starts using a cookie, this page changes on the same day and the date above moves with it.",
+      "items": [
+        {
+          "title": "What the site receives",
+          "body": "The [privacy policy](/privacy/) covers the details: what the site receives from you and why it is kept."
+        },
+        {
+          "title": "Questions",
+          "body": "The [contact page](/contact/) reaches the owner of the site, who reads every message sent through the form."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie Policy — Codes Bizarre Run",
+    "description": "Codes Bizarre Run sets no tracking cookies. What the site stores, what it does not, and how to clear cookies in your browser.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Codes Bizarre Run"
+    }
+  }
+}

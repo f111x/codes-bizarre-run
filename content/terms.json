@@ -1,0 +1,81 @@
+{
+  "title": "Terms of Use — Codes Bizarre Run",
+  "description": "The rules for using Codes Bizarre Run: an unofficial fan reference, content provided as it stands, and codes and game facts that change without notice.",
+  "h1": "Terms of Use — Codes Bizarre Run",
+  "heroText": "Read this before you rely on anything here. Codes Bizarre Run is an independent, unofficial fan reference for A Bizarre Run, run by its owner. It is not affiliated with, sponsored by or endorsed by the game's developers or by Roblox.",
+  "ctas": [
+    {
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "use-of-site",
+      "title": "What you may do with the site",
+      "body": "The site exists to help you find a code and redeem it in your own Roblox session. That is the whole permission you need.",
+      "items": [
+        {
+          "title": "Read it, check it, redeem it",
+          "body": "Use the pages to look up a code, read the redemption steps and redeem the code yourself in game."
+        },
+        {
+          "title": "Quote it and link to it",
+          "body": "Short quotations and links back are fine. Republishing whole pages as your own is not, and neither is pretending the site is an official source."
+        },
+        {
+          "title": "No accounts, nothing to buy",
+          "body": "There is nothing to sign up for and nothing for sale on this site, so no account rules apply to you here."
+        },
+        {
+          "title": "Names and images belong to their owners",
+          "body": "A Bizarre Run, Roblox, Stand Arrows and the other names and images it mentions belong to their owners and are used here only to identify the game."
+        }
+      ]
+    },
+    {
+      "id": "no-warranty",
+      "title": "No warranty on codes or game facts",
+      "body": "Everything on the site is published as it was checked, and game content moves faster than any page can. Read it as a dated record.",
+      "items": [
+        {
+          "title": "Codes expire and can be refused",
+          "body": "A code that paid out yesterday can stop working today. Every listing carries the date it was last verified, and a date means checked, not guaranteed."
+        },
+        {
+          "title": "Rewards and prices change",
+          "body": "Updates change what a code pays, what an item costs and where it can be bought, so any reward figure is a snapshot of one day."
+        },
+        {
+          "title": "Use it at your own risk",
+          "body": "We cannot enter codes on your account, cannot restore anything inside the game and cannot undo what you do in game."
+        },
+        {
+          "title": "External pages are theirs",
+          "body": "Roblox, the wiki and the news pages we link to are run by other people. Their rules, their availability and their content are theirs, not ours."
+        },
+        {
+          "title": "Tell us when something is wrong",
+          "body": "If a page is out of date or a code is listed wrongly, [tell us](/contact/) and we will check it. What we keep when you write is covered in the [privacy policy](/privacy/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of Use — Codes Bizarre Run",
+    "description": "Terms of use for Codes Bizarre Run, an independent unofficial fan reference for A Bizarre Run.",
+    "author": {
+      "@type": "Organization",
+      "name": "Codes Bizarre Run"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Codes Bizarre Run"
+    },
+    "url": "https://site.example/terms/",
+    "inLanguage": "en"
+  }
+}

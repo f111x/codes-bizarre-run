@@ -1,0 +1,271 @@
+{
+  "title": "Accessibility Statement — Codes Bizarre Run",
+  "description": "How Codes Bizarre Run works for keyboard and screen reader users: real text for every code, copy code buttons, and the game's redemption steps.",
+  "h1": "Accessibility at Codes Bizarre Run",
+  "heroText": "Every code on this site is text a browser can read, and every control has a name a screen reader can announce. This page sets out how the site behaves for keyboard and screen reader users, and what A Bizarre Run itself asks for before a code goes in.",
+  "ctas": [
+    {
+      "label": "Open the redeem guide",
+      "href": "/redeem-codes/",
+      "primary": true
+    },
+    {
+      "label": "Report an accessibility problem",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-the-site-is-built",
+      "title": "How the site is built",
+      "body": "Codes Bizarre Run is built so that the whole code list can be read and operated without a mouse. Here is what that means in practice.",
+      "items": [
+        {
+          "title": "Keyboard operation",
+          "body": "Tab moves through the codes and controls in reading order, and Enter or Space activates the button that has focus."
+        },
+        {
+          "title": "Links that say where they go",
+          "body": "A link names the page it leads to, so you hear the redeem guide rather than click here."
+        },
+        {
+          "title": "Nothing hides behind hover",
+          "body": "Reward lists and status labels are visible without hovering; hovering only adds a note."
+        },
+        {
+          "title": "Reward names written out",
+          "body": "Rewards are written the way the game writes them, such as Rokakaka Fruit, Stand Arrow and Spin Ticket, so they are pronounced the same way you see them."
+        },
+        {
+          "title": "Images described in words",
+          "body": "Every image carries alt text saying what it shows, so it is read out instead of skipped."
+        }
+      ]
+    },
+    {
+      "id": "copying-a-code",
+      "title": "Copying a code without a mouse",
+      "body": "A code is only useful if it reaches the game quickly. The copy code button beside each entry does that in one press.",
+      "steps": [
+        {
+          "title": "Focus the button",
+          "body": "Tab until the copy code button next to the code has focus. Its label is the code itself, for example copy code for 50KLIKES, so you hear which row you are on before you take anything."
+        },
+        {
+          "title": "Press it",
+          "body": "Enter or Space activates the focused button and the code lands on your clipboard. Nothing has to be highlighted and dragged."
+        },
+        {
+          "title": "Paste it in the game",
+          "body": "Open A Bizarre Run, find the code box in the shop, and paste the clipboard into it. That box belongs to the game, so nothing on this site can fill it in for you."
+        },
+        {
+          "title": "Check the result",
+          "body": "The game confirms what you received. If nothing happens, the code may have expired or a stray space may have been pasted along with it."
+        }
+      ]
+    },
+    {
+      "id": "game-requirements",
+      "title": "What the game asks for before a code goes in",
+      "body": "A Bizarre Run gates its code box behind a few steps. [PCGamesN's A Bizarre Run codes guide](https://www.pcgamesn.com/a-bizarre-run/) and the [A Bizarre Run wiki's Codes page](https://a-bizarre-run.fandom.com/wiki/Codes) describe the same sequence, read on 9 December 2026, and the table below gives each step with its source.",
+      "table": {
+        "caption": "A Bizarre Run's redemption requirements, read on 9 December 2026",
+        "columns": [
+          "Requirement",
+          "What you do",
+          "Status"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Tutorial",
+              "Finish the short tutorial before the code list opens.",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "flow-tutorial",
+            "evidenceRefs": [
+              "ev_078"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://www.pcgamesn.com/a-bizarre-run/"
+          },
+          {
+            "cells": [
+              "Three races",
+              "Reach stage two by finishing three races.",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "flow-three-races",
+            "evidenceRefs": [
+              "ev_078"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://www.pcgamesn.com/a-bizarre-run/"
+          },
+          {
+            "cells": [
+              "Codes button",
+              "Open the code list with the Codes button in the game.",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "flow-codes-button",
+            "evidenceRefs": [
+              "ev_078"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://www.pcgamesn.com/a-bizarre-run/"
+          },
+          {
+            "cells": [
+              "Bottom of the list",
+              "Scroll all the way to the bottom to reach the code box.",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "flow-bottom",
+            "evidenceRefs": [
+              "ev_078"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://www.pcgamesn.com/a-bizarre-run/"
+          },
+          {
+            "cells": [
+              "Redeem",
+              "Paste the code and press Redeem to see what you unlocked.",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "flow-redeem",
+            "evidenceRefs": [
+              "ev_078"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://www.pcgamesn.com/a-bizarre-run/"
+          },
+          {
+            "cells": [
+              "Where codes live",
+              "The game's wiki records that codes are redeemed in the shop.",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "flow-shop",
+            "evidenceRefs": [
+              "ev_081"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://a-bizarre-run.fandom.com/wiki/Codes"
+          }
+        ],
+        "lastCheckedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "what-we-have-not-verified",
+      "title": "What we have not verified",
+      "body": "Some things sit outside what can be checked from here, and we would rather say so than guess.",
+      "items": [
+        {
+          "title": "The game's own menus",
+          "body": "We have not played A Bizarre Run with a screen reader, so how the game's own code box behaves is not something we can promise. The table above is the published method, read on 9 December 2026."
+        },
+        {
+          "title": "Codes seen from outside",
+          "body": "Nobody confirms a code without entering it in the game, so an unconfirmed code here is a report rather than a promise. What this site lists is what has been reported to us, with a date on each entry."
+        },
+        {
+          "title": "Old browsers",
+          "body": "The site is built for current browsers. On an outdated one, a table may not reflow into a single column and a button may sit off screen."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I read this site with a screen reader?",
+      "answer": "Yes. Codes, reward lists and status labels are real text that a screen reader can read in order, and nothing on the site flashes or moves on its own."
+    },
+    {
+      "question": "Can I zoom in, or use a phone?",
+      "answer": "Text and table cells are set in relative units, so browser zoom to 200% reflows each table into one column: code first, then rewards, then status, still in reading order. A phone gets the same single-column layout."
+    },
+    {
+      "question": "How do I know a code's status without relying on colour?",
+      "answer": "Each status is printed as a word next to the code (Working, Unconfirmed, Expired), so a screen reader announces the same word a sighted player reads. The [status legend on the home page](/) lists every label the site uses."
+    },
+    {
+      "question": "How do I report an accessibility problem?",
+      "answer": "Use the [contact form](/contact/) and include the page address, the browser or screen reader you use, and what you expected to happen. The site's owner reads every message."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Accessibility at Codes Bizarre Run",
+        "description": "How Codes Bizarre Run works for keyboard and screen reader users, and what A Bizarre Run asks for before a code goes in.",
+        "author": {
+          "@type": "Organization",
+          "name": "Codes Bizarre Run"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Codes Bizarre Run"
+        },
+        "dateModified": "2026-12-09",
+        "mainEntityOfPage": "https://site.example/accessibility/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I read this site with a screen reader?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Codes, reward lists and status labels are real text that a screen reader can read in order, and nothing on the site flashes or moves on its own."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I zoom in, or use a phone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Text and table cells are set in relative units, so browser zoom to 200% reflows each table into one column: code first, then rewards, then status, still in reading order. A phone gets the same single-column layout."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I know a code's status without relying on colour?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Each status is printed as a word next to the code (Working, Unconfirmed, Expired), so a screen reader announces the same word a sighted player reads. The status legend on the home page lists every label the site uses."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I report an accessibility problem?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use the contact form and include the page address, the browser or screen reader you use, and what you expected to happen. The site's owner reads every message."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "hero": {
+    "src": "/images/accessibility-keyboard.jpg",
+    "alt": "Close-up of a black computer keyboard, the main way players reach a code list without a mouse.",
+    "caption": "A keyboard is enough to reach every code on this site.",
+    "credit": "Photo by W.carter, CC BY-SA 4.0, via Wikimedia Commons (File:Camera zoom burst on a Microsoft computer keyboard in Tuntorp 8.jpg)",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Camera_zoom_burst_on_a_Microsoft_computer_keyboard_in_Tuntorp_8.jpg"
+  }
+}

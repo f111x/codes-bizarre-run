@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-09T03:38:41.607Z",
+  "assets": {
+    "/images/a-bizarre-run-codes-card.png": {
+      "path": "/images/a-bizarre-run-codes-card.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A person holds a smartphone with its bright screen facing upward and taps it with the other hand in a dark setting.",
+      "subjectTags": [
+        "smartphone",
+        "hand",
+        "touchscreen",
+        "dark"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 84,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-09T03:38:41.607Z",
+      "sourceEtag": "a96afff8ebd83bdd67eca9a14d63f698"
+    },
+    "/images/accessibility-keyboard.jpg": {
+      "path": "/images/accessibility-keyboard.jpg",
+      "width": 1040,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "Close-up of two hands typing on a black keyboard illuminated by white backlighting against a dark background.",
+      "subjectTags": [
+        "keyboard",
+        "typing",
+        "hands",
+        "backlight",
+        "accessibility"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 87,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-09T03:38:41.607Z",
+      "sourceEtag": "ee9bf6dd5ce6b774fc10ae06f0533881"
+    },
+    "/images/run-highway-night.jpg": {
+      "path": "/images/run-highway-night.jpg",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A curving multi-lane highway at night, with red and white vehicle lights forming long streaks beneath streetlamps.",
+      "subjectTags": [
+        "highway",
+        "night",
+        "traffic",
+        "light-trails",
+        "streetlights"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 91,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-09T03:38:41.607Z",
+      "sourceEtag": "4e7c23a1c29787e935c44b12cada9a9c"
+    },
+    "/images/run-shop.jpeg": {
+      "path": "/images/run-shop.jpeg",
+      "width": 1733,
+      "height": 1300,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "An old general store interior with a service counter, glass display cases, shelves of goods, scales, and vintage signs.",
+      "subjectTags": [
+        "general-store",
+        "counter",
+        "shelves",
+        "vintage",
+        "scales"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 90,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-09T03:38:41.607Z",
+      "sourceEtag": "772755fccaef353ed847cb70f6db4a6e"
+    },
+    "/images/shop-aisle.jpg": {
+      "path": "/images/shop-aisle.jpg",
+      "width": 975,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "A dim, narrow storage aisle with tall shelving packed with boxes and goods on both sides, fluorescent lights overhead, and a bright opening at the far end.",
+      "subjectTags": [
+        "warehouse",
+        "aisle",
+        "shelves",
+        "storage",
+        "boxes"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "atmospheric-background",
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-09T03:38:41.607Z",
+      "sourceEtag": "620aeda0e1af23c803db6bc08ea0b35e"
+    },
+    "/images/typing-on-phone.jpg": {
+      "path": "/images/typing-on-phone.jpg",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "Close-up of a person's hands typing on a white computer keyboard, with one finger pressing a key against a dark desk.",
+      "subjectTags": [
+        "typing",
+        "hands",
+        "keyboard",
+        "computer",
+        "close-up"
+      ],
+      "composition": "isolated-subject",
+      "textDensity": "none",
+      "qualityScore": 91,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-09T03:38:41.607Z",
+      "sourceEtag": "0f321869e983df8a036f1e0fb80f6d21"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-09T03:38:41.607Z"
+  }
+}

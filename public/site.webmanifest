@@ -1,0 +1,16 @@
+{
+  "name": "Codes Bizarre Run",
+  "short_name": "Codes Bizarre Run",
+  "description": "The A Bizarre Run code list we check in the game ourselves: what each code gives, whether it still works, and when we last verified it.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#101319",
+  "theme_color": "#101319",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
