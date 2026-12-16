@@ -10,6 +10,7 @@ import ContactPage from "./ContactPage";
 import CookiesPage from "./CookiesPage";
 import PrivacyPage from "./PrivacyPage";
 import RedeemCodesPage from "./RedeemCodesPage";
+import RewardsPage from "./RewardsPage";
 import TermsPage from "./TermsPage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
@@ -29,6 +30,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/cookies/": CookiesPage,
   "/privacy/": PrivacyPage,
   "/redeem-codes/": RedeemCodesPage,
+  "/rewards/": RewardsPage,
   "/terms/": TermsPage,
 };
 

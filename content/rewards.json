@@ -1,0 +1,128 @@
+{
+  "title": "A Bizarre Run Item Rewards: What Each Code Gives",
+  "description": "What each A Bizarre Run code rewards — Rokakaka Fruit, Stand Arrow, shiny arrow, Spin Ticket and cash — and which one to redeem first.",
+  "h1": "Item Rewards in A Bizarre Run: What Each Code Gives",
+  "heroText": "Every A Bizarre Run code pays one of five rewards: a Rokakaka Fruit, a Stand Arrow, a shiny Stand Arrow, a Spin Ticket, or cash. Each reward comes from a code entered in the in-game Redeem field, and the descriptions on this page are from the [A Bizarre Run Wiki](https://a-bizarre-run.fandom.com/wiki/Codes), read 9 December 2026.",
+  "ctas": [
+    {
+      "label": "Open the current codes list",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Redeem a code step by step",
+      "href": "/redeem-codes/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rokakaka-fruit",
+      "title": "Rokakaka Fruit",
+      "body": "The wiki describes the Rokakaka Fruit as an item, not cash. It is one of the five rewards a code can pay.",
+      "items": [
+        {
+          "title": "What it is",
+          "body": "An item that sits in your inventory until you eat it. It is not cash, and it is not a direct upgrade."
+        },
+        {
+          "title": "What eating it does",
+          "body": "Eating it in the lobby removes the Stand you have equipped. It does not give you a new Stand — you use a Stand Arrow afterwards to get one. The wiki states no other effect, and none is confirmed in game."
+        }
+      ]
+    },
+    {
+      "id": "stand-arrow",
+      "title": "Stand Arrow",
+      "body": "A Stand Arrow is the reward that gives you a Stand. The wiki lists it as an item you use.",
+      "items": [
+        {
+          "title": "What it is for",
+          "body": "Using a Stand Arrow gives you a Stand. The arrow is the item that sets your Stand."
+        },
+        {
+          "title": "The moment it gives you",
+          "body": "The reward is the moment — you use the arrow and your Stand is set, with no waiting or extra steps. The wiki does not give stats for a Stand Arrow, and neither does this page."
+        }
+      ]
+    },
+    {
+      "id": "shiny-stand-arrow",
+      "title": "Shiny Stand Arrow",
+      "body": "A shiny Stand Arrow is a separate reward from a regular Stand Arrow on the wiki's code table.",
+      "items": [
+        {
+          "title": "How it differs",
+          "body": "The wiki lists a shiny Stand Arrow as a rarer variant of the Stand Arrow. It is a separate reward, not the same item."
+        },
+        {
+          "title": "Whether to save it",
+          "body": "A regular Stand Arrow gives you a Stand now. If you have no Stand yet, a regular arrow unblocks progression sooner. If you already have a Stand you are happy with, a shiny arrow is worth saving for a different result. Which result is better in game is not confirmed."
+        }
+      ]
+    },
+    {
+      "id": "spin-ticket",
+      "title": "Spin Ticket",
+      "body": "A Spin Ticket is not a direct reward. The code gives you a ticket, and the ticket is what you use.",
+      "items": [
+        {
+          "title": "What it is for",
+          "body": "A Spin Ticket is used to unlock Spin in A Bizarre Run."
+        },
+        {
+          "title": "How you get the reward",
+          "body": "The code pays a ticket into your inventory. You do not receive Spin directly from the code — the ticket is the reward, and you use it in game to unlock Spin."
+        }
+      ]
+    },
+    {
+      "id": "cash-rewards",
+      "title": "Cash rewards",
+      "body": "Cash codes pay in-game currency, not an item. The amounts are on the home code table, not on this page.",
+      "items": [
+        {
+          "title": "How cash compares with items",
+          "body": "Cash is immediate and spendable in game. Item rewards sit in your inventory until you use them. A cash code pays the amount in the reward column on the [home code list](/)."
+        },
+        {
+          "title": "Where the amounts are",
+          "body": "The reward column on the home code list shows the amount each cash code pays, next to its last verification date. This page does not repeat those amounts."
+        }
+      ]
+    },
+    {
+      "id": "which-to-chase-first",
+      "title": "Which reward to chase first",
+      "body": "There is no single best reward. The right one depends on where you are in the game.",
+      "items": [
+        {
+          "title": "If you have no Stand",
+          "body": "A Stand Arrow code unblocks progression sooner — the arrow gives you a Stand, which is what you need to play. A Rokakaka Fruit code helps too, by letting you remove the Stand you have so you can use a Stand Arrow to get a new one."
+        },
+        {
+          "title": "If you are early or low on cash",
+          "body": "A cash code helps more when you are early or low. Cash is spendable immediately, where items need to be used in game."
+        },
+        {
+          "title": "If you already have a Stand",
+          "body": "A shiny Stand Arrow is worth saving for if you want a different result. A regular arrow is worth redeeming only if you want to change your Stand now."
+        }
+      ]
+    },
+    {
+      "id": "see-rewards",
+      "title": "See which code gives which reward",
+      "body": "The tool is the home code list. This page only explains the items that rewards give you.",
+      "items": [
+        {
+          "title": "Current codes list",
+          "body": "Open the [home code list](/) to see each code's reward and status."
+        },
+        {
+          "title": "Redeem steps",
+          "body": "The [redeem page](/redeem-codes/) has the in-game steps, from the Codes button to the Redeem field."
+        }
+      ]
+    }
+  ]
+}

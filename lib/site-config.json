@@ -209,6 +209,17 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-09"
+    },
+    {
+      "path": "/rewards/",
+      "contentKey": "rewards",
+      "role": "guide",
+      "title": "A Bizarre Run Item Rewards: What Each Code Gives",
+      "description": "What each A Bizarre Run code rewards — Rokakaka Fruit, Stand Arrow, shiny arrow, Spin Ticket and cash — and which one to redeem first.",
+      "index": true,
+      "navLabel": "Item rewards",
+      "lastModified": "2026-12-16",
+      "canonical": "/rewards/"
     }
   ],
   "nav": [
@@ -219,6 +230,10 @@
     {
       "label": "Redeem Codes",
       "href": "/redeem-codes/"
+    },
+    {
+      "label": "Item rewards",
+      "href": "/rewards/"
     }
   ],
   "navGroups": [],
@@ -923,7 +938,6 @@
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": null,
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -1673,6 +1687,10 @@
         {
           "label": "Redeem codes step by step",
           "href": "/redeem-codes/"
+        },
+        {
+          "label": "Item rewards",
+          "href": "/rewards/"
         }
       ]
     },
@@ -1707,5 +1725,8 @@
       ]
     }
   ],
-  "footerNote": "Codes Bizarre Run is an independent, unofficial fan reference for A Bizarre Run, run by its owner. It is not made by, sponsored by or endorsed by the game's creator or by Roblox. Codes are published as the sources state them and can expire without notice."
+  "footerNote": "Codes Bizarre Run is an independent, unofficial fan reference for A Bizarre Run, run by its owner. It is not made by, sponsored by or endorsed by the game's creator or by Roblox. Codes are published as the sources state them and can expire without notice.",
+  "analyticsTags": {
+    "ga4": "G-R6FM041V7C"
+  }
 }
