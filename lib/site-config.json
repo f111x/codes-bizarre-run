@@ -231,6 +231,17 @@
       "navLabel": "How We Verify Codes",
       "lastModified": "2026-12-17",
       "canonical": "/methodology/"
+    },
+    {
+      "path": "/expired-codes/",
+      "contentKey": "expired-codes",
+      "role": "guide",
+      "title": "A Bizarre Run Expired Codes — Codes Bizarre Run",
+      "description": "See which A Bizarre Run codes have expired, why they stop working, and how to tell an expired code from a typo, with verified dates.",
+      "index": true,
+      "navLabel": "Expired Codes",
+      "lastModified": "2026-12-17",
+      "canonical": "/expired-codes/"
     }
   ],
   "nav": [
@@ -241,6 +252,10 @@
     {
       "label": "Redeem Codes",
       "href": "/redeem-codes/"
+    },
+    {
+      "label": "Expired Codes",
+      "href": "/expired-codes/"
     },
     {
       "label": "Item rewards",
@@ -1702,6 +1717,10 @@
         {
           "label": "Redeem codes step by step",
           "href": "/redeem-codes/"
+        },
+        {
+          "label": "Expired codes",
+          "href": "/expired-codes/"
         },
         {
           "label": "Item rewards",

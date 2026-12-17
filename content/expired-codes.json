@@ -1,0 +1,151 @@
+{
+  "title": "A Bizarre Run Expired Codes — Codes Bizarre Run",
+  "description": "See which A Bizarre Run codes have expired, why they stop working, and how to tell an expired code from a typo, with verified dates.",
+  "h1": "A Bizarre Run Expired Codes: What They Look Like and Why They Stop Working",
+  "heroText": "An expired A Bizarre Run code is one that once redeemed successfully in the in-game Redeem field and now returns the expired message. The archive on this page holds the site's own record of every code verified expired, using the same record the live code list uses.",
+  "ctas": [
+    {
+      "label": "Open the current codes list",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Redeem a code step by step",
+      "href": "/redeem-codes/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "expired-code-archive",
+      "title": "The expired code archive",
+      "body": "The archive below is the site's own record of expired codes. It is the same record the live code list uses, so a code shown Expired on the home list has its full history here.",
+      "items": [
+        {
+          "title": "What each row carries",
+          "body": "Each row carries the code, its reward, its last verified date and its source. The reward column shows the item or cash the code paid, the last verified date shows when the site last confirmed the code in game, and the source column says where the record came from."
+        },
+        {
+          "title": "Codes in the archive",
+          "body": "The archive holds update codes like UPDATE3 and MIDWEEKUPDATE, and milestone codes like 50KLIKES. Any code the site verifies as expired is added here, and the live list shows it as Expired."
+        },
+        {
+          "title": "The live list reads the same record",
+          "body": "The home code list reads from the same records. A code shown Expired on the live list appears in this archive, and a code in this archive appears as Expired on the live list."
+        }
+      ]
+    },
+    {
+      "id": "why-codes-expire",
+      "title": "Why codes expire",
+      "body": "A code stops working for one of two reasons: a weekly update replaces it, or the milestone window it was tied to closes.",
+      "items": [
+        {
+          "title": "Update codes",
+          "body": "Update codes like UPDATE3 and MIDWEEKUPDATE stop when the next weekly update replaces them. The official cadence is weekly, so the previous update's code is no longer redeemable at the next update."
+        },
+        {
+          "title": "Milestone codes",
+          "body": "Milestone codes like 50KLIKES stop when the like-milestone window closes. The code is tied to a like target, and when the window closes the code expires."
+        },
+        {
+          "title": "The site's records",
+          "body": "The site's verified records match the official weekly cadence, so an update code's last verified date sits before the next weekly update's release."
+        }
+      ]
+    },
+    {
+      "id": "typical-validity",
+      "title": "How long codes usually last",
+      "body": "From the site's verified records, the two code types have different typical lifetimes.",
+      "items": [
+        {
+          "title": "Update codes",
+          "body": "Update codes usually last until the next weekly update."
+        },
+        {
+          "title": "Milestone codes",
+          "body": "Milestone codes last while the milestone window is open."
+        },
+        {
+          "title": "Where the expiry dates are",
+          "body": "The actual expiry date for each code is in the archive record above. No other section on this page states a code's expiry date."
+        }
+      ]
+    },
+    {
+      "id": "expired-vs-mistyped",
+      "title": "Expired code or a typo?",
+      "body": "The game's error message and the site's record together tell you which one you have.",
+      "items": [
+        {
+          "title": "An expired code once worked",
+          "body": "An expired code redeemed successfully before, and now the game returns the expired message. The site's archive shows it as Expired with a past verification date."
+        },
+        {
+          "title": "A mistyped code never worked",
+          "body": "A mistyped code never worked in the first place. The game usually returns a different error for it, because it never accepted the code."
+        },
+        {
+          "title": "The status column settles it",
+          "body": "If the site shows a code as Expired with a past last-verified date, the code was confirmed working before and now isn't. If a code is not in the site's records at all, it may be mistyped — check the live list."
+        }
+      ]
+    },
+    {
+      "id": "confirm-on-live-list",
+      "title": "Confirm a code on the live list",
+      "body": "The home code list is the tool to confirm whether a specific code has expired.",
+      "items": [
+        {
+          "title": "Working / Unconfirmed / Expired",
+          "body": "The home list shows each code as Working, Unconfirmed or Expired, with its last verified date. The status is the site's current judgment for that code."
+        },
+        {
+          "title": "Open the live list",
+          "body": "Open the [home code list](/) to check a specific code."
+        },
+        {
+          "title": "If it shows Expired",
+          "body": "If the live list shows the code as Expired, the archive on this page has the record. If it shows Working, the code was confirmed in game on the date shown."
+        }
+      ]
+    },
+    {
+      "id": "when-game-says-expired",
+      "title": "What to do when the game says a code is expired",
+      "body": "The game's message is the final say in the moment, but the live list is the site's verified record.",
+      "items": [
+        {
+          "title": "Pick a Working code",
+          "body": "Pick a code the live list shows as Working. A Working code is one the site confirmed in game, so it is redeemable now."
+        },
+        {
+          "title": "Report a disagreement",
+          "body": "If you believe the site's status disagrees with what the game showed, report it via the [contact page](/contact/). The site re-verifies codes in game, and your report helps."
+        },
+        {
+          "title": "Redeem steps",
+          "body": "If you need the in-game steps from the Codes button to the Redeem field, the [redeem page](/redeem-codes/) has them."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How often are codes re-verified in game?",
+      "answer": "The site re-verifies codes on its verification schedule. The last verified date on each row is the most recent time the site confirmed that code in the in-game Redeem field."
+    },
+    {
+      "question": "What does Unconfirmed mean?",
+      "answer": "Unconfirmed is a code the site has not yet tested in game. It is listed separately from Working and Expired, and it is not counted as working until the site redeems it successfully."
+    },
+    {
+      "question": "How does the site show both records when sources disagree?",
+      "answer": "When two sources disagree on a code's status, the site keeps both records side by side, each with its own source and observation date. It does not merge them into one status."
+    },
+    {
+      "question": "Where do the expiry records come from?",
+      "answer": "The expiry records come from the site's own in-game verification. A code is marked expired only after the site tries it in game and the game returns the expired message."
+    }
+  ]
+}
