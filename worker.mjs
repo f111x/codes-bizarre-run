@@ -113,6 +113,43 @@ export function cacheControlFor(pathname, status) {
 import { handleContact } from "./backend/contact.mjs";
 import { handleSiteEvents } from "./backend/events.mjs";
 
+// Retain the site's public hashed stylesheets across deploys. Next's hashed
+// CSS and the platform's static files never change under their name, but a
+// deploy that drops one (a route removed, a chunk split) leaves every
+// visitor's cached copy of the old page pointing at a 404 until their cache
+// turns over. In production only, when the request is a plain GET for one of
+// those exact hashed .css paths:
+//   - a 200 text/css answer is stored in the Cache API, tagged X-Shipsite-Style
+//     so only what this function put there is ever restored; and
+//   - a 404 that has such a stored answer restores that exact cached file, so
+//     the old page keeps its styles instead of the 404 page.
+// Every other request (preview, a query string, a Range, an Authorization
+// header, a path that is not hashed .css, any non-GET method) passes through
+// untouched, and the Cache API is best-effort: its availability never blocks
+// asset delivery.
+async function retainedStyle(request, response, env, ctx) {
+  const url = new URL(request.url);
+  if (env.SHIPSITE_ENVIRONMENT !== "production" || request.method !== "GET" || url.search ||
+      request.headers.has("Authorization") || request.headers.has("Range") ||
+      !/^\/(?:_next\/static\/(?:chunks|css)|__shipsite\/static)\/(?:recipe\.)?[a-z0-9_-]{8,}\.css$/i.test(url.pathname)) return response;
+  try {
+    const cache = globalThis.caches?.default;
+    if (!cache) return response;
+    if (response.status === 404) {
+      const old = await cache.match(url.href);
+      if (old?.status === 200 && old.headers.get("X-Shipsite-Style") === "1" && /^text\/css\b/i.test(old.headers.get("Content-Type"))) return old;
+    }
+    if (ctx?.waitUntil && response.status === 200 && /^text\/css\b/i.test(response.headers.get("Content-Type")) &&
+        !response.headers.has("Set-Cookie") && !/private|no-store/i.test(response.headers.get("Cache-Control"))) {
+      const copy = new Response(response.clone().body, { headers: {
+        "Content-Type": "text/css; charset=utf-8", "Cache-Control": "public, max-age=2592000, immutable", "X-Shipsite-Style": "1",
+      } });
+      ctx.waitUntil(cache.put(url.href, copy).catch(() => {}));
+    }
+  } catch { /* Cache availability never blocks asset delivery. */ }
+  return response;
+}
+
 // The site's own backend routes. Codes Bizarre Run has no accounts, no sign-in
 // and no paid plan, so the Worker answers only what the pages call: the
 // contact form's inbox and the site's event stream. Every other address is a
@@ -124,7 +161,7 @@ const API_ROUTES = {
 };
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     // A site API route: answered here, in the Worker, before any static asset is
@@ -138,7 +175,7 @@ export default {
       contactHeaders.set("Referrer-Policy", referrerPolicyFor(request.url));
       return new Response(contact.body, { status: contact.status, headers: contactHeaders });
     }
-    const response = await env.ASSETS.fetch(request);
+    const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
     if (cacheControl) headers.set("Cache-Control", cacheControl);
