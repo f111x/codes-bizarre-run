@@ -1726,7 +1726,9 @@
     }
   ],
   "footerNote": "Codes Bizarre Run is an independent, unofficial fan reference for A Bizarre Run, run by its owner. It is not made by, sponsored by or endorsed by the game's creator or by Roblox. Codes are published as the sources state them and can expire without notice.",
+  "attribution": false,
   "analyticsTags": {
     "ga4": "G-R6FM041V7C"
-  }
+  },
+  "googleSiteVerification": "brRTGPjBxxXpeDt4lxxE6BqdsUBO9fnlfIgj15bYUGk"
 }
