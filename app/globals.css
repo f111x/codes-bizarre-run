@@ -25,6 +25,7 @@
   --step: 8px;
   --content: 1200px;
   --measure: 74ch;
+  --space-section: 56px;
   --font-display: "Big Shoulders Display", "Arial Narrow", Arial, sans-serif;
   --font-text: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -440,25 +441,27 @@ body {
   white-space: nowrap;
 }
 
-/* Sections: the content edge the whole site shares. */
+/* Sections: the content edge the whole site shares. One gap token between
+   same-level sections, one measure for a heading and the reading text. */
 .cbr-section {
   max-width: var(--content);
   margin: 0 auto;
   padding: 0 24px;
 }
 .cbr-section + .cbr-section {
-  margin-top: 56px;
+  margin-top: var(--space-section);
 }
-.cbr-section > h2 {
+.cbr-section h2 {
+  max-width: var(--measure);
   margin-bottom: 12px;
 }
-.cbr-section > h2 + .cbr-prose {
+.cbr-split-main > h2 + .cbr-prose {
   margin-top: 0;
 }
 
 .cbr-split {
   display: grid;
-  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  grid-template-columns: minmax(0, var(--measure)) minmax(16rem, 1fr);
   gap: 40px;
   align-items: start;
 }
@@ -502,14 +505,21 @@ body {
   max-width: var(--measure);
 }
 .cbr-list li {
+  display: grid;
+  grid-template-columns: minmax(0, 22ch) minmax(0, 1fr);
+  column-gap: 22px;
   padding: 14px 0;
   border-top: 1px solid var(--line);
 }
 .cbr-list li:last-child {
   border-bottom: 1px solid var(--line);
 }
+.cbr-list li h3 {
+  margin: 0;
+  font-size: 1.08rem;
+}
 .cbr-list li p {
-  margin: 4px 0 0;
+  margin: 0;
   color: var(--muted);
 }
 
@@ -522,6 +532,10 @@ body {
 }
 .cbr-steps li {
   counter-increment: cbr-step;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: 14px;
+  align-items: start;
   padding: 16px 0;
   border-top: 1px solid var(--line);
 }
@@ -529,21 +543,25 @@ body {
   border-bottom: 1px solid var(--line);
 }
 .cbr-step-number {
-  display: inline-block;
-  min-width: 2ch;
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: var(--surface-2);
   color: var(--accent);
   font-family: var(--font-display);
   font-size: 1.1rem;
   font-weight: 700;
-  margin-right: 10px;
+  margin: 0;
 }
 .cbr-steps h3 {
-  display: inline;
-  margin: 0;
+  display: block;
+  margin: 0 0 6px;
   font-size: 1.08rem;
 }
 .cbr-steps p {
-  margin: 6px 0 0;
+  margin: 0;
   color: var(--muted);
 }
 
@@ -758,12 +776,7 @@ body {
 
 /* ---- the FAQ block ---------------------------------------------------- */
 .cbr-faq {
-  max-width: var(--content);
-  margin: 56px auto 0;
-  padding: 0 24px;
-}
-.cbr-faq h2 {
-  margin-bottom: 18px;
+  margin: 0;
 }
 .cbr-faq-item {
   padding: 16px 0;
@@ -772,13 +785,10 @@ body {
 .cbr-faq-item:last-child {
   border-bottom: 1px solid var(--line);
 }
-.cbr-faq-item h3 {
-  font-family: var(--font-display);
-  font-size: 1.3rem;
-  font-weight: 700;
+.cbr-faq-item dt {
   margin: 0 0 6px;
 }
-.cbr-faq-item p {
+.cbr-faq-item dd {
   margin: 0;
   color: var(--muted);
   max-width: var(--measure);

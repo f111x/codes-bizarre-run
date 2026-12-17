@@ -35,7 +35,7 @@
         },
         {
           "title": "The Roblox group is optional",
-          "body": "The game shows a message asking you to join its Roblox group, but a code redeems without joining it. Join only if you want the announcements."
+          "body": "The game shows a message asking you to join its Roblox group. Join only if you want the announcements."
         }
       ]
     },
@@ -101,7 +101,7 @@
         },
         {
           "title": "The group message keeps coming back",
-          "body": "The in-game message asking you to join the Roblox group reads like a requirement, but a code redeems without joining it. Skip past the prompt and paste the code."
+          "body": "The game keeps nudging you to join its Roblox group, and the message comes back after you dismiss it. Skip past the prompt and paste the code in the codes panel."
         },
         {
           "title": "The reward looks different from the list",
