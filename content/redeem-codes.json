@@ -43,6 +43,12 @@
       "id": "step-by-step",
       "title": "Redeeming a code, step by step",
       "body": "This is the order the game expects, with the interface labels it uses.",
+      "image": {
+        "src": "/images/run-shop.jpeg",
+        "alt": "A Bizarre Run shop panel with the Codes button at the bottom of the list",
+        "credit": "A Bizarre Run Wiki (Fandom community wiki)",
+        "sourceUrl": "https://a-bizarre-run.fandom.com/wiki/File:Run_Shop.jpeg"
+      },
       "steps": [
         {
           "title": "Open the game in Roblox",
@@ -89,7 +95,7 @@
       "items": [
         {
           "title": "It says the code is invalid",
-          "body": "Check the string first: capitals, no spaces, nothing after the last letter from the paste. A lowercase letter or one stray space is enough to make a correct code fail."
+          "body": "Check the string first: capitals, no spaces, nothing after the last letter from the paste, then read it against the row in the table once more."
         },
         {
           "title": "It worked yesterday and fails today",

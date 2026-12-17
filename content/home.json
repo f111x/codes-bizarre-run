@@ -461,35 +461,7 @@
     {
       "id": "redeem-summary",
       "title": "Redeem codes in the shop panel",
-      "body": "Every code goes into the shop panel, and the Codes button sits at the very bottom of it. The [full walkthrough](/redeem-codes/) shows the same path with a screenshot of the panel.",
-      "steps": [
-        {
-          "title": "Open the game",
-          "body": "Start A Bizarre Run in Roblox and finish the short tutorial."
-        },
-        {
-          "title": "Reach stage two",
-          "body": "Race three times; the codes box unlocks once you are past stage two."
-        },
-        {
-          "title": "Open the shop",
-          "body": "Open the shop panel and scroll all the way to the bottom of it."
-        },
-        {
-          "title": "Press Codes",
-          "body": "The Codes button sits at the end of the list, so it is easy to miss while you are mid-race."
-        },
-        {
-          "title": "Paste and redeem",
-          "body": "Paste the code into the box, tap Redeem, and the game shows what you have unlocked."
-        }
-      ],
-      "image": {
-        "src": "/images/run-shop.jpeg",
-        "alt": "A Bizarre Run shop panel with the Codes button at the bottom of the list",
-        "credit": "A Bizarre Run Wiki (Fandom community wiki)",
-        "sourceUrl": "https://a-bizarre-run.fandom.com/wiki/File:Run_Shop.jpeg"
-      }
+      "body": "Every code goes into the shop panel, and the Codes button sits at the very bottom of it. The [full walkthrough](/redeem-codes/) has every step, with a screenshot of the panel."
     },
     {
       "id": "troubleshooting-summary",
