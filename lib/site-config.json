@@ -220,6 +220,17 @@
       "navLabel": "Item rewards",
       "lastModified": "2026-12-16",
       "canonical": "/rewards/"
+    },
+    {
+      "path": "/methodology/",
+      "contentKey": "methodology",
+      "role": "guide",
+      "title": "How Are A Bizarre Run Codes Verified?",
+      "description": "See how A Bizarre Run codes are verified: what the game checks when you paste a code, how we test each code, and what Active, Unconfirmed and Expired mean.",
+      "index": true,
+      "navLabel": "How We Verify Codes",
+      "lastModified": "2026-12-17",
+      "canonical": "/methodology/"
     }
   ],
   "nav": [
@@ -234,6 +245,10 @@
     {
       "label": "Item rewards",
       "href": "/rewards/"
+    },
+    {
+      "label": "How We Verify Codes",
+      "href": "/methodology/"
     }
   ],
   "navGroups": [],
@@ -1691,6 +1706,10 @@
         {
           "label": "Item rewards",
           "href": "/rewards/"
+        },
+        {
+          "label": "How we verify codes",
+          "href": "/methodology/"
         }
       ]
     },

@@ -1,0 +1,131 @@
+{
+  "title": "How Are A Bizarre Run Codes Verified?",
+  "description": "See how A Bizarre Run codes are verified: what the game checks when you paste a code, how we test each code, and what Active, Unconfirmed and Expired mean.",
+  "h1": "How A Bizarre Run Codes Are Verified",
+  "heroText": "A code is only verified after someone types it into the game's own code box and the game answers. This page shows what that answer has to be, what the game checks when a code is pasted, how each code is tested here, and what Active, Expired and Unconfirmed mean.",
+  "ctas": [
+    {
+      "label": "See the verified codes list",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Redeem a code in game",
+      "href": "/redeem-codes/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-verification-means",
+      "title": "What verification means here",
+      "body": "Verification is one narrow test: someone types the code into the code box inside the game's store, and the game answers. If the game accepts it and the reward lands, the code is verified. Everything else about a code is a source, not a verification.",
+      "items": [
+        {
+          "title": "The test is the code box, nothing else",
+          "body": "A code is never verified by its release date, by an update that mentions it, or by another site listing it as working. Those things may be true or wrong. The only fact this page treats as settled is what the game does with the code when it is entered."
+        },
+        {
+          "title": "Verified and unverified are different things",
+          "body": "A code that has been entered and accepted is verified. A code that has only been seen in an announcement or on another page is not. Keeping that distinction is the whole reason the statuses on this site exist."
+        }
+      ]
+    },
+    {
+      "id": "what-the-game-checks",
+      "title": "What the game checks when you paste a code",
+      "body": "When a code is pasted into the field, the game's store checks four things before it does anything. All four happen at the code box, and the game reports the outcome as either the reward credited or an error message.",
+      "items": [
+        {
+          "title": "The four checks",
+          "body": "The code has to be an exact match, it has to not already be redeemed on your account, and it has to not be expired. If any one of those fails, nothing is credited. There is no fifth check that a page can influence."
+        },
+        {
+          "title": "What the answer looks like",
+          "body": "The store answers two ways: the reward text you redeemed for, or an error message. That answer is what gets recorded for each row. You can see the in-game field and the error wording on the [redeem page](/redeem-codes/)."
+        }
+      ]
+    },
+    {
+      "id": "how-each-code-is-tested",
+      "title": "How each code is tested here",
+      "body": "Testing a code is a short, repeatable task done by hand in the game. One person runs it, writes down what they found, and checks the reward against the official wiki before the row is published.",
+      "items": [
+        {
+          "title": "Enter, record, cross-check",
+          "body": "An editor opens the game's store, enters the code, and records three things: whether it was accepted, the exact reward text the game showed, and the timestamp of that attempt. The reward text is then checked character for character against the official wiki's code table."
+        },
+        {
+          "title": "When two sources disagree, both are shown",
+          "body": "If the wiki and the in-game result do not match, the row keeps both instead of quietly picking one. You see the two sources and each one's date, and you can see for yourself which is newer. No conflicting record is merged into a single clean answer."
+        }
+      ]
+    },
+    {
+      "id": "why-some-codes-are-unconfirmed",
+      "title": "Why some codes are marked Unconfirmed",
+      "body": "A code becomes Unconfirmed when it has been newly announced or seen in a source but not yet typed into the game's code box. Until it is tested in-game, nobody here can say the game will accept it.",
+      "items": [
+        {
+          "title": "Seen but not yet tested",
+          "body": "Official announcements and sources put codes out first. Those codes appear as Unconfirmed so players can see what is out there, and so this page is honest that the game has not been asked yet."
+        },
+        {
+          "title": "Kept out of the main table",
+          "body": "Unconfirmed codes sit in their own section, never mixed into the Active rows of the [codes list](/). That keeps the table you copy from trustworthy: every row in the table has been entered and accepted. When an Unconfirmed code is tested and accepted, it moves into the table and its status changes with it."
+        }
+      ]
+    },
+    {
+      "id": "active-expired-unconfirmed",
+      "title": "Active, Expired and Unconfirmed",
+      "body": "Every row on the codes list carries one of three statuses and the time it was last verified. The status is what happened in the game, not a guess about a date.",
+      "items": [
+        {
+          "title": "Active",
+          "body": "The code was entered in the game's store and accepted. This is the only status that means the game gave it to someone recently."
+        },
+        {
+          "title": "Expired",
+          "body": "The code was tested and rejected in game, or an official source has confirmed it stopped working. Either way the game will not hand out the reward from it now."
+        },
+        {
+          "title": "Unconfirmed",
+          "body": "Not yet tested in game. These are listed apart from the table and never counted as verified."
+        }
+      ]
+    },
+    {
+      "id": "where-new-codes-appear",
+      "title": "Where newly verified codes appear",
+      "body": "The live codes table on the homepage is the first place a newly verified code shows up. This page is the how and why; the table is where you actually copy from.",
+      "items": [
+        {
+          "title": "The live table comes first",
+          "body": "A code that has just been entered and accepted in the game's store goes into the homepage table, with its reward, its status and the time it was verified. Copy it from there and follow the steps on the [redeem page](/redeem-codes/) to get it in game."
+        },
+        {
+          "title": "Below the table",
+          "body": "The Unconfirmed section sits under the table on that same page, so you can check what is out there without it ever being mistaken for a verified row. The rewards each code pays for are described on the [rewards page](/rewards/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Are these codes legit?",
+      "answer": "A code on this site is legit in the narrow sense that matters: it was entered into the game's own code box and the game accepted it. Nothing here is verified from a date or from another site's word. If a code has not been entered in game, it is marked Unconfirmed rather than claimed to work."
+    },
+    {
+      "question": "Can I trust the statuses on the site?",
+      "answer": "Trust them as far as they are stated. A status only reports one fact — what happened when the code was typed in. A row also shows when it was last verified, so you can tell how recent the test is, and conflicting sources are shown side by side rather than silently resolved. That means the record can change when a new test does."
+    },
+    {
+      "question": "Why can two sites disagree about the same code?",
+      "answer": "Because there is no shared feed of which codes still work. One site may have last tested a code before it expired and still lists it as active, while another tested it later and recorded the rejection. Both are reporting what they saw, at different times. This site keeps the in-game result and its timestamp next to the row, so you can compare rather than guess."
+    },
+    {
+      "question": "What should I do if a code says Unconfirmed?",
+      "answer": "You can try it in the game's code box, since that is the only thing that settles whether it works. If the game accepts it, it moves into the verified table and its status changes. Until then it stays out of the main rows so the codes list does not hand you something untested as if it were safe."
+    }
+  ]
+}

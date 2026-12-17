@@ -121,6 +121,10 @@
         {
           "title": "Redeem steps",
           "body": "The [redeem page](/redeem-codes/) has the in-game steps, from the Codes button to the Redeem field."
+        },
+        {
+          "title": "How codes are verified",
+          "body": "How a code earns its Active, Unconfirmed or Expired status is on the [how codes are verified page](/methodology/)."
         }
       ]
     }
