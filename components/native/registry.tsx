@@ -14,6 +14,7 @@ import ExpiredCodesPage from "./ExpiredCodesPage";
 import RedeemCodesPage from "./RedeemCodesPage";
 import RewardsPage from "./RewardsPage";
 import TermsPage from "./TermsPage";
+import UpdatesPage from "./UpdatesPage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -36,5 +37,6 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/redeem-codes/": RedeemCodesPage,
   "/rewards/": RewardsPage,
   "/terms/": TermsPage,
+  "/updates/": UpdatesPage,
 };
 

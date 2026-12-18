@@ -1,0 +1,113 @@
+{
+  "title": "A Bizarre Run Update Log: What Each Update Changed",
+  "description": "See what each A Bizarre Run update changed: new codes, retired codes and Stand availability, with last verified dates from our weekly in-game checks.",
+  "h1": "A Bizarre Run Update Log: What Each Update Changed",
+  "heroText": "The newest update is at the top. Each dated row records what changed and when it was last checked by redeeming in game. Use it to see what changed since your last visit, then open the live code list and redeem a current code.",
+  "ctas": [
+    {
+      "label": "Open the current codes list",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-updates-change",
+      "title": "What an update can change",
+      "body": "A Bizarre Run gets a new update about once a week. An update can add new codes, retire old ones, or change what a code pays."
+    },
+    {
+      "id": "dated-update-table",
+      "title": "How to read the dated table",
+      "body": "The update table is dated and ordered from the most recent update to the oldest one shown.",
+      "items": [
+        {
+          "title": "Start at the newest row",
+          "body": "The most recent update is shown first, with earlier changes below it."
+        },
+        {
+          "title": "Codes introduced",
+          "body": "A row lists the codes added with that update."
+        },
+        {
+          "title": "Codes ended",
+          "body": "The same row lists the codes that stopped working with it."
+        }
+      ]
+    },
+    {
+      "id": "how-entries-are-verified",
+      "title": "How entries are verified",
+      "body": "Every entry carries a last verified date from entering the code in the game and redeeming it.",
+      "items": [
+        {
+          "title": "No verified record",
+          "body": "Where this page holds no verified record for a period, it says so instead of filling in a guess."
+        }
+      ]
+    },
+    {
+      "id": "redeem-fresh-codes-early",
+      "title": "Why to redeem a fresh code early",
+      "body": "A code added with an update usually stops working at the next weekly update, so a fresh code is worth redeeming early."
+    },
+    {
+      "id": "stand-availability",
+      "title": "Stand availability changes",
+      "body": "The log notes when a Stand's availability changes with an update."
+    },
+    {
+      "id": "official-discord-announcements",
+      "title": "Where announcements appear first",
+      "body": "The official Discord is where update announcements appear first. New codes are often shared there too."
+    },
+    {
+      "id": "live-list-and-expired-archive",
+      "title": "From the log to a redeemable code",
+      "body": "The log records how the list changed. The live code list is where you confirm what is current, and expired codes are kept in a separate archive.",
+      "items": [
+        {
+          "title": "Live code list",
+          "body": "Current codes, their status, and their last verified date are checked in the live code list on the homepage."
+        },
+        {
+          "title": "Expired archive",
+          "body": "Expired codes are archived separately on the [expired codes page](/expired-codes/)."
+        },
+        {
+          "title": "Changed rewards",
+          "body": "If an update changes what a code pays, the [rewards page](/rewards/) explains what that reward gives you."
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources behind an update entry",
+      "body": "Three sources support an update entry, and the row records the observation date for the check.",
+      "items": [
+        {
+          "title": "Official update announcement",
+          "body": "This is where the update itself is announced."
+        },
+        {
+          "title": "In-game redeem result",
+          "body": "This is the test that gives an entry its last verified date."
+        },
+        {
+          "title": "Wiki code table",
+          "body": "This provides the code and reward reference."
+        },
+        {
+          "title": "Observation date",
+          "body": "This is the date recorded alongside the in-game check."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does this page tell me how to redeem a code?",
+      "answer": "No. It records what changed in updates. Follow the in-game steps on the [redeem page](/redeem-codes/)."
+    }
+  ]
+}

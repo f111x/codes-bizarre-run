@@ -50,6 +50,10 @@
         {
           "title": "The site's records",
           "body": "The site's verified records match the official weekly cadence, so an update code's last verified date sits before the next weekly update's release."
+        },
+        {
+          "title": "Which update changed the list",
+          "body": "What each weekly update added or retired is in the [update log](/updates/)."
         }
       ]
     },
