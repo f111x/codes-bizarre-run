@@ -242,6 +242,17 @@
       "navLabel": "Expired Codes",
       "lastModified": "2026-12-17",
       "canonical": "/expired-codes/"
+    },
+    {
+      "path": "/updates/",
+      "contentKey": "updates",
+      "role": "guide",
+      "title": "A Bizarre Run Update Log: What Each Update Changed",
+      "description": "See what each A Bizarre Run update changed: new codes, retired codes and Stand availability, with last verified dates from our weekly in-game checks.",
+      "index": true,
+      "navLabel": "Update log",
+      "lastModified": "2026-12-18",
+      "canonical": "/updates/"
     }
   ],
   "nav": [
@@ -260,6 +271,10 @@
     {
       "label": "Item rewards",
       "href": "/rewards/"
+    },
+    {
+      "label": "Update log",
+      "href": "/updates/"
     },
     {
       "label": "How We Verify Codes",
@@ -1729,6 +1744,10 @@
         {
           "label": "How we verify codes",
           "href": "/methodology/"
+        },
+        {
+          "label": "Update log",
+          "href": "/updates/"
         }
       ]
     },

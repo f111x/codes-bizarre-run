@@ -125,6 +125,10 @@
         {
           "title": "How codes are verified",
           "body": "How a code earns its Active, Unconfirmed or Expired status is on the [how codes are verified page](/methodology/)."
+        },
+        {
+          "title": "What an update changed",
+          "body": "Which codes each weekly update added or retired is in the [update log](/updates/)."
         }
       ]
     }
