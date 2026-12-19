@@ -111,26 +111,8 @@
     },
     {
       "id": "see-rewards",
-      "title": "See which code gives which reward",
-      "body": "The tool is the home code list. This page only explains the items that rewards give you.",
-      "items": [
-        {
-          "title": "Current codes list",
-          "body": "Open the [home code list](/) to see each code's reward and status."
-        },
-        {
-          "title": "Redeem steps",
-          "body": "The [redeem page](/redeem-codes/) has the in-game steps, from the Codes button to the Redeem field."
-        },
-        {
-          "title": "How codes are verified",
-          "body": "How a code earns its Active, Unconfirmed or Expired status is on the [how codes are verified page](/methodology/)."
-        },
-        {
-          "title": "What an update changed",
-          "body": "Which codes each weekly update added or retired is in the [update log](/updates/)."
-        }
-      ]
+      "title": "Go to the live code list",
+      "body": "This page only explains the items that rewards give you. Open the [home code list](/) to see each code's reward and status, or read [what each update changed](/updates/) before you redeem."
     }
   ],
   "faq": [
