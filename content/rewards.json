@@ -132,5 +132,31 @@
         }
       ]
     }
+  ],
+  "faq": [
+    {
+      "question": "Which reward should I redeem first?",
+      "answer": "There is no single best reward — the right one depends on where you are in the game. If you have no Stand, a Stand Arrow code unblocks progression sooner, because the arrow gives you a Stand, which is what you need to play. If you are early or low on cash, a cash code helps more, because cash is spendable immediately. If you already have a Stand you are happy with, a shiny Stand Arrow is worth saving for a different result."
+    },
+    {
+      "question": "Does a Rokakaka Fruit give me cash or a Stand?",
+      "answer": "Neither. The wiki describes the Rokakaka Fruit as an item, not cash. It sits in your inventory until you eat it, and eating it in the lobby removes the Stand you have equipped. It does not give you a new Stand — you use a Stand Arrow afterwards to get one. The wiki states no other effect, and none is confirmed in game."
+    },
+    {
+      "question": "What does a Stand Arrow give me?",
+      "answer": "Using a Stand Arrow gives you a Stand. The reward is the moment — you use the arrow and your Stand is set, with no waiting or extra steps. The wiki does not give stats for a Stand Arrow, and neither does this page."
+    },
+    {
+      "question": "Is a shiny Stand Arrow a different reward from a regular one?",
+      "answer": "Yes. The wiki lists a shiny Stand Arrow as a rarer variant of the Stand Arrow and a separate reward, not the same item. If you have no Stand yet, a regular arrow unblocks progression sooner. If you already have a Stand you are happy with, a shiny arrow is worth saving for a different result. Which result is better in game is not confirmed."
+    },
+    {
+      "question": "Does a Spin Ticket unlock Spin by itself?",
+      "answer": "No. A Spin Ticket is not a direct reward. The code pays a ticket into your inventory, and the ticket is what you use in game to unlock Spin."
+    },
+    {
+      "question": "Where are the amounts a cash code pays?",
+      "answer": "On the [home code list](/), not on this page. A cash code pays the amount in the reward column on the home code list, next to its last verification date. This page does not repeat those amounts."
+    }
   ]
 }
