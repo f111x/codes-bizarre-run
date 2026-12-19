@@ -24,7 +24,11 @@
   --radius-control: 9px;
   --step: 8px;
   --content: 1200px;
-  --measure: 74ch;
+  /* In px, not ch: a ch unit resolves against the element's own font, so a
+   display-font heading and a text-font paragraph never agree (74ch measured
+   1067px on a heading and 704px on the paragraph below it). A fixed length
+   is the only way one measure holds across the page. */
+--measure: 704px;
   --space-section: 56px;
   --font-display: "Big Shoulders Display", "Arial Narrow", Arial, sans-serif;
   --font-text: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
@@ -573,12 +577,14 @@ body {
   margin-bottom: 0;
 }
 .cbr-home-answer {
-  max-width: 68ch;
+  max-width: var(--measure);
   margin-top: 18px;
   color: var(--muted);
 }
 .cbr-tool-section {
-  margin-top: 28px;
+  /* One spacing token for every same-level section; the tool is the first
+     section so it takes the token instead of the odd 28px it had. */
+  margin-top: var(--space-section);
 }
 .cbr-tool-section .cbr-split-main {
   min-width: 0;
