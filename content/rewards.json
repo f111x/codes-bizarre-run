@@ -82,7 +82,7 @@
       "items": [
         {
           "title": "How cash compares with items",
-          "body": "Cash is immediate and spendable in game. Item rewards sit in your inventory until you use them. A cash code pays the amount in the reward column on the [home code list](/)."
+          "body": "Cash is immediate and spendable in game. Item rewards sit in your inventory until you use them."
         },
         {
           "title": "Where the amounts are",
@@ -138,7 +138,7 @@
     },
     {
       "question": "Where are the amounts a cash code pays?",
-      "answer": "On the [home code list](/), not on this page. A cash code pays the amount in the reward column on the home code list, next to its last verification date. This page does not repeat those amounts."
+      "answer": "This page does not list them. The [Cash rewards section](#cash-rewards) explains where a cash code pays its amount."
     }
   ]
 }
