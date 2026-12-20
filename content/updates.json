@@ -24,7 +24,14 @@
         {
           "title": "Start at the newest row",
           "body": "The most recent update is shown first, with earlier changes below it."
-        },
+        }
+      ]
+    },
+    {
+      "id": "codes-introduced-ended",
+      "title": "Codes introduced and ended",
+      "body": "Each dated row lists both the codes an update introduced and the codes it ended.",
+      "items": [
         {
           "title": "Codes introduced",
           "body": "A row lists the codes added with that update."
@@ -38,13 +45,12 @@
     {
       "id": "how-entries-are-verified",
       "title": "How entries are verified",
-      "body": "Every entry carries a last verified date from entering the code in the game and redeeming it.",
-      "items": [
-        {
-          "title": "No verified record",
-          "body": "Where this page holds no verified record for a period, it says so instead of filling in a guess."
-        }
-      ]
+      "body": "Every entry carries a last verified date from entering the code in the game and redeeming it."
+    },
+    {
+      "id": "no-verified-record",
+      "title": "No verified record",
+      "body": "Where this page holds no verified record for a period, it says so instead of filling in a guess."
     },
     {
       "id": "redeem-fresh-codes-early",
@@ -60,25 +66,6 @@
       "id": "official-discord-announcements",
       "title": "Where announcements appear first",
       "body": "The official Discord is where update announcements appear first. New codes are often shared there too."
-    },
-    {
-      "id": "live-list-and-expired-archive",
-      "title": "From the log to a redeemable code",
-      "body": "The log records how the list changed. The live code list is where you confirm what is current, and expired codes are kept in a separate archive.",
-      "items": [
-        {
-          "title": "Live code list",
-          "body": "Current codes, their status, and their last verified date are checked in the live code list on the homepage."
-        },
-        {
-          "title": "Expired archive",
-          "body": "Expired codes are archived separately on the [expired codes page](/expired-codes/)."
-        },
-        {
-          "title": "Changed rewards",
-          "body": "If an update changes what a code pays, the [rewards page](/rewards/) explains what that reward gives you."
-        }
-      ]
     },
     {
       "id": "sources",
@@ -108,6 +95,10 @@
     {
       "question": "Does this page tell me how to redeem a code?",
       "answer": "No. It records what changed in updates. Follow the in-game steps on the [redeem page](/redeem-codes/)."
+    },
+    {
+      "question": "Where are the codes an update ended kept?",
+      "answer": "The [expired codes page](/expired-codes/) lists the codes that stopped working with an update."
     }
   ]
 }
