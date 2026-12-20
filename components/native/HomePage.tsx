@@ -6,32 +6,10 @@
 
 import { Fragment } from "react";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
-import type { PageContent } from "@/lib/content";
 import { uiStringsFor } from "@/lib/ui-strings";
 import CodesTool from "./CodesTool";
 import { renderCopy } from "./copy";
-import { ContentSection, FaqList, type NativePageProps } from "./page-parts";
-
-type HomeCtas = NonNullable<PageContent["ctas"]>;
-
-/** The page's calls to action, held until the closing section so the first
- * screen stays the headline and the tool. */
-function CtaRow({ ctas }: { ctas: HomeCtas }) {
-  if (!ctas?.length) return null;
-  return (
-    <div className="cta-row">
-      {ctas.map((cta) => (
-        <a
-          key={cta.label}
-          className={cta.primary ? "btn btn-primary" : "btn btn-ghost"}
-          href={cta.href}
-        >
-          {cta.label}
-        </a>
-      ))}
-    </div>
-  );
-}
+import { ContentSection, CtaRow, FaqList, type NativePageProps } from "./page-parts";
 
 export default function HomePage({ content, config }: NativePageProps) {
   const strings = uiStringsFor(config.language);

@@ -34,6 +34,25 @@ export function PageHead({ content }: { content: PageContent }) {
   );
 }
 
+/** The page's calls to action, held until the closing section so the first
+ * screen stays the headline and the tool. */
+export function CtaRow({ ctas }: { ctas: NonNullable<PageContent["ctas"]> }) {
+  if (!ctas?.length) return null;
+  return (
+    <div className="cta-row">
+      {ctas.map((cta) => (
+        <a
+          key={cta.label}
+          className={cta.primary ? "btn btn-primary" : "btn btn-ghost"}
+          href={cta.href}
+        >
+          {cta.label}
+        </a>
+      ))}
+    </div>
+  );
+}
+
 /** One section of a page: its heading, its text, its picture, its list, its
  * steps, its table. The order inside a section is the order a reader needs
  * them. */
