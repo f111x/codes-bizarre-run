@@ -19,7 +19,7 @@
     {
       "id": "current-status",
       "title": "Current status: 0 working codes as of 9 December 2026",
-      "body": "No code is confirmed working right now. The last source check was on 9 December 2026. Two codes — MIDWEEKUPDATE and UPDATE3 — are still listed as usable by their sources but have not been redeemed in game, so they carry the Unconfirmed status: worth a try, not a guarantee. Try one and tell us the result on the contact page."
+      "body": "No code is confirmed working right now. The last source check was on 9 December 2026. Two codes — MIDWEEKUPDATE and UPDATE3 — are still listed as usable by their sources but have not been redeemed in game, so they carry the Unconfirmed status: worth a try, not a guarantee. The table below lists all 21 codes our sources published for the 2026 season, and 19 of them are already expired."
     },
     {
       "id": "live-codes-table",
@@ -521,7 +521,7 @@
   "faq": [
     {
       "question": "Which A Bizarre Run code is usable right now?",
-      "answer": "MIDWEEKUPDATE is the only code the fan wiki still lists as active, and PCGamesN still lists UPDATE3 as new. Neither has been redeemed in game yet, so both rows carry the Unconfirmed status rather than Working. Try one, then tell us the result on the [contact page](/contact/) and we will correct that row's status."
+      "answer": "MIDWEEKUPDATE is the only code the fan wiki still lists as active, and PCGamesN still lists UPDATE3 as new. Neither has been redeemed in game yet, so both rows carry the Unconfirmed status rather than Working."
     },
     {
       "question": "Do I have to join the Roblox group to redeem a code?",
@@ -568,7 +568,7 @@
             "name": "Which A Bizarre Run code is usable right now?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "MIDWEEKUPDATE is the only code the fan wiki still lists as active, and PCGamesN still lists UPDATE3 as new. Neither has been redeemed in game yet, so both rows carry the Unconfirmed status rather than Working. Try one, then tell us the result on the contact page and we will correct that row's status."
+              "text": "MIDWEEKUPDATE is the only code the fan wiki still lists as active, and PCGamesN still lists UPDATE3 as new. Neither has been redeemed in game yet, so both rows carry the Unconfirmed status rather than Working."
             }
           },
           {
