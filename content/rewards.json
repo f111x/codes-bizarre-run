@@ -1,6 +1,6 @@
 {
   "title": "A Bizarre Run Item Rewards: What Each Code Gives",
-  "description": "What each A Bizarre Run code rewards — Rokakaka Fruit, Stand Arrow, shiny arrow, Spin Ticket and cash — and which one to redeem first.",
+  "description": "What each A Bizarre Run code rewards — Rokakaka Fruit, Stand Arrow, shiny arrow, Spin Ticket and cash — what Stands are, and which reward to redeem first.",
   "h1": "Item Rewards in A Bizarre Run: What Each Code Gives",
   "heroText": "Every A Bizarre Run code pays one of five rewards: a Rokakaka Fruit, a Stand Arrow, a shiny Stand Arrow, a Spin Ticket, or cash. Each reward comes from a code entered in the in-game Redeem field, and the descriptions on this page are from the [A Bizarre Run Wiki](https://a-bizarre-run.fandom.com/wiki/Codes), read 9 December 2026.",
   "ctas": [
@@ -87,6 +87,25 @@
         {
           "title": "Where the amounts are",
           "body": "The reward column on the home code list shows the amount each cash code pays, next to its last verification date. This page does not repeat those amounts."
+        }
+      ]
+    },
+    {
+      "id": "stands",
+      "title": "Stands in A Bizarre Run",
+      "body": "A Stand is the ability your character uses in A Bizarre Run. The [Stand Arrow](#stand-arrow) reward is the item that sets yours, and [which Stands the game names](#which-stands) are listed below. The names below are the ones the game's update log and the wiki name, read 9 December 2026 — names the evidence does not show are not listed here.",
+      "items": [
+        {
+          "title": "What a Stand is",
+          "body": "A Stand is the ability your character fights with. It is what you play with in A Bizarre Run; without one, the game shows you what to do first. How the Stand Arrow sets yours is in the [Stand Arrow section](#stand-arrow)."
+        },
+        {
+          "title": "Which Stands are in the game",
+          "body": "The update log names Standless, Spin, Star Platinum, Tusk, Anubis, Oyecomova, Mr. President, The Sun, D4C (with two skins) and Sandman as Stands. Oh! Lonesome Me is a track, not a Stand, and is not listed here; Anti-Team, Gyro Zeppeli, Steel Ball and Kneel are in-game elements, not Stands."
+        },
+        {
+          "title": "Stages and modes the same log names",
+          "body": "The same log names Stage 1, Stage 2 and Stage 3, The Battlegrounds, The Stable, Scary Monsters, Wired, Blocking Dummy and Attacking Dummy as the stages and modes you play through. The [update log](/updates/) lists each with the update that added it."
         }
       ]
     },
