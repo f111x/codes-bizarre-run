@@ -89,6 +89,99 @@
           "body": "This is the date recorded alongside the in-game check."
         }
       ]
+    },
+    {
+      "id": "worked-example",
+      "title": "Reading one dated row end to end",
+      "body": "Take the row dated 2 Dec 2026 for MIDWEEKUPDATE. It is a real row from this log, and reading it field by field shows what the page is telling you.",
+      "items": [
+        {
+          "title": "The code",
+          "body": "The first column is the code itself: MIDWEEKUPDATE, one word in capitals. This is the string you copy, not a label. A code typed with a lowercase letter or a stray space will not redeem."
+        },
+        {
+          "title": "The reward",
+          "body": "The reward column reads '3 Rokakaka Fruit, 2 Stand Arrows and $2,000'. That is what the source says the code pays. [What each reward gives](/rewards/) explains each item; the fruit and the arrows sit in your inventory until you use them."
+        },
+        {
+          "title": "The release date",
+          "body": "The row says the code was released on 2 Dec 2026. That is the date the source published it, not a promise that it still works today."
+        },
+        {
+          "title": "The status",
+          "body": "The status column reads 'unconfirmed'. The source lists the code as active, but it has not been redeemed in game since our last check, so this log cannot confirm it."
+        },
+        {
+          "title": "The last verified date",
+          "body": "The row was last verified on 9 Dec 2026, the day we read the source and checked the record. That is the date to compare against when you decide how far to trust the row."
+        },
+        {
+          "title": "The source",
+          "body": "The last column names the source, the A Bizarre Run Wiki, and notes it lists the code as active. Where two sources disagree on one code, both readings stay in the table."
+        },
+        {
+          "title": "Copy the code",
+          "body": "Copy MIDWEEKUPDATE exactly as the row writes it, one word in capitals with no spaces."
+        },
+        {
+          "title": "Open the live list",
+          "body": "Open the [current codes list](/) and compare the row against it. The live table is the page the code actually gets redeemed from."
+        },
+        {
+          "title": "Redeem in game",
+          "body": "Paste the code into the in-game Redeem field and press Redeem. The [redeem page](/redeem-codes/) walks through the order the game expects."
+        },
+        {
+          "title": "Unconfirmed is not a pass",
+          "body": "An unconfirmed status is not a pass. The row says the code is worth a try because its source lists it as active; it does not say the code works. If the game refuses it, the row told you that was possible."
+        }
+      ]
+    },
+    {
+      "id": "decision-criteria",
+      "title": "Which row to trust",
+      "body": "When more than one row or more than one page speaks about a code, this log keeps a fixed order of reading. It never guesses or upgrades a status to fill a gap.",
+      "items": [
+        {
+          "title": "Newest row first",
+          "body": "Rows are ordered from the most recent update to the oldest shown. Start at the top and read down; the newest row is the one that reflects the latest change to a code."
+        },
+        {
+          "title": "Two rows disagree",
+          "body": "Where two sources disagree on one code, both readings stay in the table and neither upgrades the status. The log records the disagreement rather than picking a winner, because it has no in-game proof of which is right."
+        },
+        {
+          "title": "Closest verification date",
+          "body": "When two readings of one code both look current, prefer the row whose last verified date is closest to today. A row checked this week reflects the source better than one checked three weeks ago."
+        },
+        {
+          "title": "Older than the latest update",
+          "body": "If a row predates the latest weekly update, treat the code as likely retired and check the [expired codes page](/expired-codes/). This log notes when an update ends a code, so a code that has survived several weekly updates is worth treating with care."
+        },
+        {
+          "title": "No verified record",
+          "body": "A row with no verified record is stated as such, never filled in. The page says where it holds no record rather than inventing a date or a status to fill the gap."
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "title": "When the log and the game do not agree",
+      "body": "The log is a reading aid, not the game. These three cases are the ones worth knowing before you use it.",
+      "items": [
+        {
+          "title": "Unconfirmed but the game refuses it",
+          "body": "The log says unconfirmed and the game refuses the code. Nothing is lost: unconfirmed was the log saying the code was worth a try, not that it worked. Report the result on the [contact page](/contact/) so the next check can update the row."
+        },
+        {
+          "title": "No row for the update",
+          "body": "The update you are looking for has no row. Only rows with a site record are kept, and the page says where it holds none. A blank is a gap in our records, not a statement that nothing changed."
+        },
+        {
+          "title": "A different reward",
+          "body": "A code paid a different reward than the row says. Rewards change between updates, and [what each reward gives](/rewards/) explains each item. Check the row's release date and the live list before you take the reward as wrong."
+        }
+      ]
     }
   ],
   "faq": [

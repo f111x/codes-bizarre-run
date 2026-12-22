@@ -19,23 +19,11 @@
     {
       "id": "requirements",
       "title": "What you need before the Codes button appears",
-      "body": "Three things decide whether a redemption works at all: where you are in the run, how the code is typed, and whether the code is still live.",
+      "body": "The codes to paste are on the [current codes list](/) and every one of them is dated. Nothing else is needed before you paste.",
       "items": [
         {
-          "title": "Roblox, and the game open",
-          "body": "Codes are redeemed in the Roblox client, in A Bizarre Run itself. There is no account on this site and no separate code tool to sign into."
-        },
-        {
-          "title": "Tutorial done, stage two reached",
-          "body": "The Codes button is not on the first stage. It shows up after the tutorial and three races, once the run reaches stage two."
-        },
-        {
-          "title": "The code typed exactly",
-          "body": "Codes are one word in capitals with no spaces: MIDWEEKUPDATE, not MID WEEK UPDATE. A lowercase letter or a stray space is enough to make it fail."
-        },
-        {
-          "title": "The Roblox group is optional",
-          "body": "The game shows a message asking you to join its Roblox group. Join only if you want the announcements."
+          "title": "No account on this site",
+          "body": "There is no account on this site and no separate code tool to sign into. You redeem inside your own Roblox session."
         }
       ]
     },
@@ -85,110 +73,30 @@
     {
       "id": "common-errors",
       "title": "Why a code does not work",
-      "body": "Most failed redemptions are one of these five, and each has a different fix.",
+      "body": "Most failed redemptions are one of these, and each needs a different fix. [What each reward gives](/rewards/) explains the items a code can pay out.",
       "items": [
         {
           "title": "It says the code is invalid",
           "body": "Check the string first: capitals, no spaces, nothing after the last letter from the paste. A lowercase letter or one stray space is enough to make a correct code fail."
         },
         {
-          "title": "It worked yesterday and fails today",
-          "body": "That is an expired code. Codes are dated on the wiki table, and closed ones stay listed there marked expired, so an old code refuses quietly instead of paying out. The [expired codes list](/expired-codes/) shows what a closed code looks like and how to tell it from a typo."
-        },
-        {
           "title": "Nothing happens when you press Redeem",
           "body": "You are most likely still in the tutorial or on stage one. The panel cannot be opened before the run reaches stage two, so there is no box to paste into yet."
         },
         {
-          "title": "The group message keeps coming back",
-          "body": "The game keeps nudging you to join its Roblox group, and the message comes back after you dismiss it. Skip past the prompt and paste the code in the codes panel."
+          "title": "No Codes button in your build",
+          "body": "A client that shows a shop counter instead of the Codes button is not missing the code option: the same code goes into the shop, where the game's own redeem prompt accepts it."
         },
         {
-          "title": "The reward looks different from the list",
-          "body": "A code can pay a different amount than an older listing did, and rewards land in your inventory rather than as cash. Rokakaka Fruit and Spin Tickets are items you use later, not numbers on a balance."
+          "title": "The reward did not appear",
+          "body": "A confirmed redemption lands as items or as cash, and the panel stays open only when the code is refused. Fruit, Spin Tickets and Stand Arrows are items you use later rather than numbers on a balance, so the reward can be credited without a change on your screen."
         }
       ]
     },
     {
       "id": "sources",
       "title": "Where these codes come from",
-      "body": "Nothing here is tested in the game automatically. Codes are read from public pages by hand and dated, so you can see how fresh each source is. Every row below was last verified on 9 December 2026. What counts as verified, and how each code is tested, is on the [how codes are verified page](/methodology/).",
-      "table": {
-        "caption": "Code sources checked for this page",
-        "columns": [
-          "Source",
-          "What it gives you",
-          "Status"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "Roblox game page",
-              "Update notes and the game's own code announcements",
-              "working"
-            ],
-            "status": "working",
-            "recordKey": "source-roblox-game-page",
-            "evidenceRefs": [
-              "ev_047"
-            ],
-            "observedAt": "2026-12-09",
-            "sourceUrl": "https://www.roblox.com/games/108055619068945/A-Bizarre-Run"
-          },
-          {
-            "cells": [
-              "Discord server",
-              "New codes are shared there; the link from the game page was broken when we checked",
-              "expired"
-            ],
-            "status": "expired",
-            "recordKey": "source-discord-server",
-            "evidenceRefs": [
-              "ev_077"
-            ],
-            "observedAt": "2026-12-09",
-            "sourceUrl": "https://www.pcgamesn.com/a-bizarre-run/"
-          },
-          {
-            "cells": [
-              "Roblox group",
-              "The game asks players to join it; whether it carries codes we could not confirm",
-              "unconfirmed"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "source-roblox-group",
-            "observedAt": "2026-12-09",
-            "sourceUrl": "https://www.roblox.com/games/108055619068945/A-Bizarre-Run"
-          },
-          {
-            "cells": [
-              "A Bizarre Run Wiki",
-              "Dated code table with active and expired markers, and the shop redemption route",
-              "working"
-            ],
-            "recordKey": "source-wiki-codes",
-            "evidenceRefs": [
-              "ev_084"
-            ],
-            "observedAt": "2026-12-09",
-            "sourceUrl": "https://a-bizarre-run.fandom.com/wiki/Codes"
-          },
-          {
-            "cells": [
-              "PCGamesN",
-              "Redemption walkthrough and the code list we cross-check against",
-              "working"
-            ],
-            "recordKey": "source-pcgamesn-codes",
-            "evidenceRefs": [
-              "ev_077"
-            ],
-            "observedAt": "2026-12-09",
-            "sourceUrl": "https://www.pcgamesn.com/a-bizarre-run/"
-          }
-        ],
-        "lastCheckedAt": "2026-12-09"
-      }
+      "body": "Codes are read from public pages by hand and dated, and the [how codes are verified page](/methodology/) says what counts as verified. The rows on this page were last read on 9 December 2026 from the [Roblox game page](https://www.roblox.com/games/108055619068945/A-Bizarre-Run) (ev_047, 9 Dec 2026), the [A Bizarre Run Wiki](https://a-bizarre-run.fandom.com/wiki/Codes) (ev_084, 9 Dec 2026), [PCGamesN](https://www.pcgamesn.com/a-bizarre-run/) (ev_077, 9 Dec 2026) and the [Discord server](https://www.pcgamesn.com/a-bizarre-run/) (ev_077, 9 Dec 2026)."
     }
   ],
   "faq": [
@@ -197,24 +105,12 @@
       "answer": "No. The game shows a message asking you to join its Roblox group, but codes redeem without it. Join the group only if you want the announcements; the redemption itself does not depend on it."
     },
     {
-      "question": "What do codes actually pay out?",
-      "answer": "Whatever the code lists as its reward. Recent codes have paid cash, Rokakaka Fruit and Spin Tickets, and the reward appears in your inventory or balance once the game confirms the paste."
-    },
-    {
       "question": "Do I need a Roblox username or password to use this site?",
       "answer": "No. The site has no accounts and no sign-up, and it never asks for a Roblox username, password or any other game login. You redeem inside your own Roblox session. What the site collects is set out in the [privacy policy](/privacy/)."
     },
     {
       "question": "Is Codes Bizarre Run official?",
       "answer": "No. It is an independent, unofficial fan reference for A Bizarre Run, run by its owner, and is not affiliated with, sponsored by or endorsed by the game's developers or by Roblox. The [terms of use](/terms/) set out the rest."
-    },
-    {
-      "question": "Is there a Discord server for A Bizarre Run codes?",
-      "answer": "Yes. A Discord server is linked at the bottom of the Roblox game page, and new codes are shared there. On 9 December 2026 the link was reported broken, so the game page and the wiki table are the reliable lists that day."
-    },
-    {
-      "question": "Do codes expire, and how do I tell?",
-      "answer": "Codes expire, and they expire quickly. Closed codes stay listed on the wiki table with their release date and an expired marker, which is how you tell a live code from an old one before you paste it."
     }
   ],
   "schema": {
@@ -223,7 +119,7 @@
       {
         "@type": "Article",
         "headline": "How to Redeem Codes in A Bizarre Run",
-        "description": "Step-by-step redemption guide for A Bizarre Run, with the requirements, the interface order, common failures and dated sources.",
+        "description": "Step-by-step redemption guide for A Bizarre Run: what you need before the Codes button appears, the interface order, and the failures specific to the redemption act.",
         "author": {
           "@type": "Organization",
           "name": "Codes Bizarre Run"
@@ -248,14 +144,6 @@
           },
           {
             "@type": "Question",
-            "name": "What do codes actually pay out?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Whatever the code lists as its reward. Recent codes have paid cash, Rokakaka Fruit and Spin Tickets, and the reward appears in your inventory or balance once the game confirms the paste."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Do I need a Roblox username or password to use this site?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -268,22 +156,6 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "No. It is an independent, unofficial fan reference for A Bizarre Run, run by its owner, and is not affiliated with, sponsored by or endorsed by the game's developers or by Roblox. The terms of use set out the rest."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is there a Discord server for A Bizarre Run codes?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. A Discord server is linked at the bottom of the Roblox game page, and new codes are shared there. On 9 December 2026 the link was reported broken, so the game page and the wiki table are the reliable lists that day."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do codes expire, and how do I tell?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Codes expire, and they expire quickly. Closed codes stay listed on the wiki table with their release date and an expired marker, which is how you tell a live code from an old one before you paste it."
             }
           }
         ]
