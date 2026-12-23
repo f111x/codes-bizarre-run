@@ -419,33 +419,6 @@
       }
     },
     {
-      "id": "status-legend",
-      "title": "How to read the status column",
-      "body": "Every row carries one of three statuses, and the date in the last column is when we last read the source for that row.",
-      "items": [
-        {
-          "title": "Working",
-          "body": "We pasted the code into the game ourselves and it redeemed. No row is marked working yet, because nobody on our side has redeemed one in game."
-        },
-        {
-          "title": "Unconfirmed",
-          "body": "A source lists the code as usable but we have not tested it ourselves, so it is worth a try rather than a guarantee."
-        },
-        {
-          "title": "Expired",
-          "body": "The source that published the code lists it as expired, which means it will not redeem any more."
-        },
-        {
-          "title": "Last verified",
-          "body": "The date we last read that source. It tells you how fresh the row is, not that a redemption was tested that day."
-        },
-        {
-          "title": "Conflicting sources",
-          "body": "When two pages list the same code differently, we keep both rows instead of quietly choosing one."
-        }
-      ]
-    },
-    {
       "id": "redeem-summary",
       "title": "Redeem codes in the shop panel",
       "body": "Every code goes into the shop panel, and the Codes button sits at the very bottom of it. The [full walkthrough](/redeem-codes/) shows the same path with a screenshot of the panel.",

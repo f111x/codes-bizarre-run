@@ -2,7 +2,7 @@
   "title": "A Bizarre Run Expired Codes — Codes Bizarre Run",
   "description": "See which A Bizarre Run codes have expired, why they stop working, and how to tell an expired code from a typo, with verified dates.",
   "h1": "A Bizarre Run Expired Codes: What They Look Like and Why They Stop Working",
-  "heroText": "An expired A Bizarre Run code is one that once redeemed successfully in the in-game Redeem field and now returns the expired message. The archive on this page holds the site's own record of every code verified expired, using the same record the live code list uses.",
+  "heroText": "An expired A Bizarre Run code once redeemed successfully in the in-game Redeem field and now returns the expired message. The archive on this page is the site's own record of every code verified expired, from the same records the home code list reads — so a status never differs between the two. To redeem one that still works, open the home code list or follow the redeem steps.",
   "ctas": [
     {
       "label": "Open the current codes list",
@@ -17,26 +17,37 @@
   "sections": [
     {
       "id": "expired-code-archive",
-      "title": "The expired code archive",
-      "body": "The archive below is the site's own record of expired codes. It is the same record the live code list uses, so a code shown Expired on the home list has its full history here.",
+      "title": "Expired code archive: code, reward, last verified date, source",
+      "body": "The archive below is the site's own record of codes verified expired. It is the same record the live code list uses, so a code shown Expired on the home list has its full history here.",
       "items": [
         {
           "title": "What each row carries",
-          "body": "Each row carries the code, its reward, its last verified date and its source. The reward column shows the item or cash the code paid, the last verified date shows when the site last confirmed the code in game, and the source column says where the record came from."
+          "body": "Each row carries the code, its reward, its last verified date and its source: what the code paid, when the site last confirmed it in game, and where the record came from."
         },
         {
-          "title": "Codes in the archive",
-          "body": "The archive holds update codes like UPDATE3 and MIDWEEKUPDATE, and milestone codes like 50KLIKES. Any code the site verifies as expired is added here, and the live list shows it as Expired."
+          "title": "Which codes are here",
+          "body": "The archive holds every code the site has verified as expired, from update codes like UPDATE3 to milestone codes like 50KLIKES. Any code the site confirms expired is added here and shown as Expired on the home list."
+        }
+      ]
+    },
+    {
+      "id": "same-record",
+      "title": "One record, consistent with the home list both ways",
+      "body": "The archive and the home code list are two views of the same records, so a status never differs between them.",
+      "items": [
+        {
+          "title": "Expired on the home list",
+          "body": "A code shown Expired on the home list appears in this archive with the same reward, last verified date and source."
         },
         {
-          "title": "The live list reads the same record",
-          "body": "The home code list reads from the same records. A code shown Expired on the live list appears in this archive, and a code in this archive appears as Expired on the live list."
+          "title": "Expired in this archive",
+          "body": "A code in this archive appears as Expired on the home list. The site marks a code expired here only after verifying it in game."
         }
       ]
     },
     {
       "id": "why-codes-expire",
-      "title": "Why codes expire",
+      "title": "Why codes expire: update codes and milestone codes",
       "body": "A code stops working for one of two reasons: a weekly update replaces it, or the milestone window it was tied to closes.",
       "items": [
         {
@@ -48,31 +59,12 @@
           "body": "Milestone codes like 50KLIKES stop when the like-milestone window closes. The code is tied to a like target, and when the window closes the code expires."
         },
         {
-          "title": "The site's records",
-          "body": "The site's verified records match the official weekly cadence, so an update code's last verified date sits before the next weekly update's release."
+          "title": "How long they usually last",
+          "body": "From the site's verified records, update codes usually last until the next weekly update, while milestone codes last while the milestone window is open. The actual last verified date for each code is in the archive above."
         },
         {
           "title": "Which update changed the list",
           "body": "What each weekly update added or retired is in the [update log](/updates/)."
-        }
-      ]
-    },
-    {
-      "id": "typical-validity",
-      "title": "How long codes usually last",
-      "body": "From the site's verified records, the two code types have different typical lifetimes.",
-      "items": [
-        {
-          "title": "Update codes",
-          "body": "Update codes usually last until the next weekly update."
-        },
-        {
-          "title": "Milestone codes",
-          "body": "Milestone codes last while the milestone window is open."
-        },
-        {
-          "title": "Where the expiry dates are",
-          "body": "The actual expiry date for each code is in the archive record above. No other section on this page states a code's expiry date."
         }
       ]
     },
@@ -88,41 +80,14 @@
         {
           "title": "A mistyped code never worked",
           "body": "A mistyped code never worked in the first place. The game usually returns a different error for it, because it never accepted the code."
-        },
-        {
-          "title": "The status column settles it",
-          "body": "If the site shows a code as Expired with a past last-verified date, the code was confirmed working before and now isn't. If a code is not in the site's records at all, it may be mistyped — check the live list."
-        }
-      ]
-    },
-    {
-      "id": "confirm-on-live-list",
-      "title": "Confirm a code on the live list",
-      "body": "The home code list is the tool to confirm whether a specific code has expired.",
-      "items": [
-        {
-          "title": "Working / Unconfirmed / Expired",
-          "body": "The home list shows each code as Working, Unconfirmed or Expired, with its last verified date. The status is the site's current judgment for that code."
-        },
-        {
-          "title": "Open the live list",
-          "body": "Open the [home code list](/) to check a specific code."
-        },
-        {
-          "title": "If it shows Expired",
-          "body": "If the live list shows the code as Expired, the archive on this page has the record. If it shows Working, the code was confirmed in game on the date shown."
         }
       ]
     },
     {
       "id": "when-game-says-expired",
       "title": "What to do when the game says a code is expired",
-      "body": "The game's message is the final say in the moment, but the live list is the site's verified record.",
+      "body": "The game's message is the final say in the moment, and the archive above is where the site's verification for that code sits.",
       "items": [
-        {
-          "title": "Pick a Working code",
-          "body": "Pick a code the live list shows as Working. A Working code is one the site confirmed in game, so it is redeemable now."
-        },
         {
           "title": "Report a disagreement",
           "body": "If you believe the site's status disagrees with what the game showed, report it via the [contact page](/contact/). The site re-verifies codes in game, and your report helps."
