@@ -152,6 +152,11 @@ body {
   max-width: 68ch;
   margin: 0 0 20px;
 }
+.page-updated {
+  margin: 0 0 20px;
+  font-size: 14px;
+  color: var(--muted);
+}
 
 .hero-actions {
   display: flex;
@@ -498,6 +503,27 @@ body {
   text-decoration-color: var(--accent);
   text-underline-offset: 3px;
 }
+.cbr-figure {
+  margin: 24px 0 0;
+  max-width: 560px;
+}
+.cbr-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.cbr-figure figcaption {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.cbr-figure-credit {
+  display: block;
+}
+
 .cbr-prose a:hover {
   color: var(--accent);
 }

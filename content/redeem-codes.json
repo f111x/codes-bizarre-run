@@ -23,7 +23,7 @@
       "items": [
         {
           "title": "No account on this site",
-          "body": "There is no account on this site and no separate code tool to sign into. You redeem inside your own Roblox session."
+          "body": "There is no account on this site and no separate code tool to sign into."
         }
       ]
     },
@@ -128,6 +128,7 @@
           "@type": "Organization",
           "name": "Codes Bizarre Run"
         },
+        "dateModified": "2026-12-09",
         "url": "https://site.example/redeem-codes/",
         "inLanguage": "en"
       },

@@ -94,10 +94,20 @@ export function DataTable({ table }: { table: PageTable }) {
 
 export function Figure({ image, className }: { image?: PageImage; className?: string }) {
   if (!image) return null;
+  const credit = image.credit
+    ? image.sourceUrl
+      ? <a href={image.sourceUrl}>{image.credit}</a>
+      : image.credit
+    : null;
   return (
     <figure className={className ? `cbr-figure ${className}` : "cbr-figure"}>
       <img src={image.src} alt={image.alt} loading="lazy" />
-      {image.caption ? <figcaption>{image.caption}</figcaption> : null}
+      {image.caption || credit ? (
+        <figcaption>
+          {image.caption}
+          {credit ? <span className="cbr-figure-credit">{credit}</span> : null}
+        </figcaption>
+      ) : null}
     </figure>
   );
 }

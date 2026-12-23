@@ -117,7 +117,7 @@
         },
         {
           "title": "The source",
-          "body": "The last column names the source, the A Bizarre Run Wiki, and notes it lists the code as active. Where two sources disagree on one code, both readings stay in the table."
+          "body": "The last column names the source, the A Bizarre Run Wiki, and notes it lists the code as active. One row carries one source's reading, so a row on its own can never show two versions of a code; a disagreement only ever shows up as two rows that name different sources."
         },
         {
           "title": "Copy the code",
